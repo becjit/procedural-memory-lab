@@ -1,0 +1,33 @@
+# Illustrative design contract; Codex must map this to the existing repo's CLI.
+project: procedural-memory-capstone
+run_name: m2_offline_dev
+mode: offline
+benchmark:
+  name: tau-bench-retail-router-extension
+  track: isolated-routing
+  release: PIN_EXACT_RELEASE_AND_SHA
+  split: development
+  hash: REPLACE_WITH_SHA256
+variants: [v1, v3, v4_mock]
+registry:
+  manifest: procedures/registry.yaml
+  policy_version: RETAIL_POLICY_PIN
+retriever:
+  method: sentence-transformer-cpu
+  model: PIN_MODEL_AND_REVISION
+  top_k: 5
+  threshold: null # tune only on development set
+jev:
+  enabled: false
+  provider: typesafe
+  model: PIN_REAL_MODEL_ID
+  timeout_seconds: 10
+  total_call_budget: 0
+  confidence_threshold: null # choose on dev set
+validation:
+  enforce_typed_arguments: true
+  deny_side_effects_outside_simulator: true
+  deny_unknown_policy_versions: true
+results:
+  format: jsonl
+  path: results/m2_dev.jsonl

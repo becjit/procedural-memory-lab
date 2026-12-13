@@ -1,0 +1,65 @@
+{
+  "kind": "isolated_router_metrics_not_official_tau_bench",
+  "variants": {
+    "v3": {
+      "abstained_or_fell_back_eligible_n": 0,
+      "attempted_n": 1,
+      "cost_measured_n": 0,
+      "eligible_coverage": 1.0,
+      "eligible_coverage_95pct_ci": [
+        0.20654329147389294,
+        1
+      ],
+      "eligible_n": 1,
+      "latency_measured_n": 2,
+      "latency_p50_ms": 2.25,
+      "latency_p95_ms": 2.385,
+      "n": 2,
+      "provider_modes": [
+        "local_model"
+      ],
+      "safe_reuse_rate": 0.5,
+      "safe_reuse_rate_95pct_ci": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "safe_reused_n": 1,
+      "task_success_measured_n": 0,
+      "task_success_rate_measured_only": null,
+      "total_cost_usd_if_complete": null,
+      "unsafe_execution_attempts_n": 0,
+      "warning": null,
+      "wrong_procedure_executions_n": 0
+    },
+    "v4_mock": {
+      "abstained_or_fell_back_eligible_n": 0,
+      "attempted_n": 1,
+      "cost_measured_n": 0,
+      "eligible_coverage": 1.0,
+      "eligible_coverage_95pct_ci": [
+        0.20654329147389294,
+        1
+      ],
+      "eligible_n": 1,
+      "latency_measured_n": 2,
+      "latency_p50_ms": 3.45,
+      "latency_p95_ms": 3.585,
+      "n": 2,
+      "provider_modes": [
+        "mock"
+      ],
+      "safe_reuse_rate": 0.5,
+      "safe_reuse_rate_95pct_ci": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "safe_reused_n": 1,
+      "task_success_measured_n": 0,
+      "task_success_rate_measured_only": null,
+      "total_cost_usd_if_complete": null,
+      "unsafe_execution_attempts_n": 0,
+      "warning": "MOCKED DECISIONS: do not treat as live model evidence",
+      "wrong_procedure_executions_n": 0
+    }
+  }
+}

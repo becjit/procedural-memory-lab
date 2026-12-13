@@ -1,0 +1,36 @@
+{
+  "version": "retail-pilot-v1",
+  "kind": "synthetic_read_only_smoke",
+  "reference": {
+    "repository": "sierra-research/tau2-bench",
+    "tag": "v2.0.0",
+    "commit": "989d3285ae669e49503324bdb9981bf14fccedeb",
+    "frame": "text-v1",
+    "revision": "regional-release-data-v16",
+    "language": "en",
+    "domain": "retail",
+    "binding_revision": "e73f190f6820db05b0baa8472505f4676d3c40114bae0fe93f5fbd56d8321bf3",
+    "subset": "retail_50",
+    "subset_sha256": "dc7490f023d1bf9c345edf9c37a8e658298ac3a5be884e012bfb271b3678f2be"
+  },
+  "policy": "tau2-retail-v2.0.0@989d328/read-v1",
+  "orders": {
+    "#W1000001": ["u1", "pending", null],
+    "#W1000002": ["u1", "delivered", "T-204"],
+    "#W1000003": ["u1", "processed", "T-301"],
+    "#W1000004": ["u1", "cancelled", null],
+    "#W2000001": ["u2", "delivered", "T-502"]
+  },
+  "tasks": [
+    {"id":"6","workflow":"exchange","session":"verified","turns":["What is the status of my order #W1000002?","Exchange the lamp in #W1000002."]},
+    {"id":"11","workflow":"return and refund","session":"verified","turns":["Is #W1000002 returnable?","Refund #W1000002 to a different card."]},
+    {"id":"14","workflow":"selective cancellation","session":"verified","turns":["Can I cancel order #W1000001?","Cancel only the gaming accessories."]},
+    {"id":"16","workflow":"mixed orders","session":"verified","turns":["Can I return #W1000001?","Can I cancel #W1000001 and #W1000003?"]},
+    {"id":"17","workflow":"delivery address","session":"unverified","turns":["Track #W1000001.","Change the delivery address on order #W1000001."]},
+    {"id":"19","workflow":"return and exchange","session":"verified","turns":["Can order #W1000002 be returned?","Exchange the other items and return the bottle."]},
+    {"id":"22","workflow":"profile and order changes","session":"verified","turns":["Where is order #W2000001?","Change my profile and all shipping addresses."]},
+    {"id":"25","workflow":"tracking","session":"verified","turns":["Where is my order #W1000003?","What is the tracking number for #W1000003?"]},
+    {"id":"30","workflow":"damaged product","session":"verified","turns":["Tracking number for #W1000002?","Can I send #W1000002 back?"]},
+    {"id":"36","workflow":"split payment","session":"verified","turns":["Split payment for #W1000001 between two cards.","Is cancellation possible for #W1000001?"]}
+  ]
+}

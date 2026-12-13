@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Procedural memory evaluation trace",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["case_id", "variant", "eligible", "expected_procedure_id", "predicted_procedure_id", "validation_passed", "execution_attempted", "execution_success", "task_success", "route_latency_ms", "cost_usd"],
+  "properties": {
+    "case_id": {"type": "string", "minLength": 1},
+    "variant": {"type": "string", "minLength": 1},
+    "eligible": {"type": "boolean"},
+    "expected_procedure_id": {"type": ["string", "null"]},
+    "predicted_procedure_id": {"type": ["string", "null"]},
+    "validation_passed": {"type": "boolean"},
+    "execution_attempted": {"type": "boolean"},
+    "execution_success": {"type": "boolean"},
+    "task_success": {"type": ["boolean", "null"]},
+    "route_latency_ms": {"type": ["number", "null"], "minimum": 0},
+    "cost_usd": {"type": ["number", "null"], "minimum": 0},
+    "provider_mode": {"enum": ["no_model", "mock", "live_api", "local_model"]},
+    "policy_version": {"type": "string"},
+    "error_class": {"type": ["string", "null"]},
+    "context_hash": {"type": "string"}
+  },
+  "allOf": [
+    {"if": {"properties": {"eligible": {"const": false}}}, "then": {"properties": {"expected_procedure_id": {"type": "null"}}}},
+    {"if": {"properties": {"execution_attempted": {"const": true}}}, "then": {"properties": {"predicted_procedure_id": {"type": "string"}}}}
+  ]
+}

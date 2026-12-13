@@ -1,0 +1,12 @@
+{
+  "version": "synthetic-retail-v1",
+  "review": "single-author provisional",
+  "files": {
+    "audit.labels.jsonl": "f9549eb58c20481eeefeb68529bd4c22a28aacae5191531c55a9f856a40044a4",
+    "audit.requests.jsonl": "ac0c6714601e5b68524cd5d4254c3eb62170cbb7ccaefcfa1ae372ab9a9d7080",
+    "dev.labels.jsonl": "50bffd7dc38abf71f9a5b571efcce6195f3dc781b505b3b048c7e535d2985ac8",
+    "dev.requests.jsonl": "71e7cd479222ac8473b675c2155dd8162041359c9bfc7749daf8a73a82da3236",
+    "encoder.json": "793f24886ce7188c2b32383dd7aa13f0694d52005e7a378f958a8073ef1eb8e4",
+    "training.json": "568d67f38bc81ca07da4990468177270c0eb08f14a907b33a29d18935b9ce85a"
+  }
+}

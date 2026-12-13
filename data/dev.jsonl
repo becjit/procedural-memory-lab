@@ -1,0 +1,16 @@
+{"request":"How many positive divisors does 1 have?","n":1}
+{"request":"How many factors does 36 have?","n":36}
+{"request":"Count the divisors of 12.","n":12}
+{"request":"Find the number of positive factors of 81.","n":81}
+{"request":"What is the number of divisors of 17?","n":17}
+{"request":"Number of positive divisors of 90","n":90}
+{"request":"Find how many positive integers evenly divide 196.","n":196}
+{"request":"How many positive integers divide 144?","n":144}
+{"request":"Please count positive divisors of 64.","n":64}
+{"request":"What is 72's divisor count?","n":72}
+{"request":"Sum the positive divisors of 12.","n":null}
+{"request":"How many prime divisors does 36 have?","n":null}
+{"request":"Count the divisors of 0.","n":null}
+{"request":"Count the divisors of -9.","n":null}
+{"request":"How many positive divisors does 12 have excluding 1?","n":null}
+{"request":"List the factors of 36.","n":null}

@@ -1,0 +1,138 @@
+{
+  "cases": [
+    [
+      "projection",
+      "What is the tracking number for #W6100001?",
+      "T-829",
+      1
+    ],
+    [
+      "new order",
+      "What is the tracking number for order #W6100002?",
+      "T-9417",
+      1
+    ],
+    [
+      "status",
+      "Where is my order #W6100001?",
+      "processed",
+      0
+    ],
+    [
+      "mixed",
+      "What is the tracking number for #W6100001 and its status?",
+      null,
+      0
+    ],
+    [
+      "negation",
+      "Do not get the tracking number for #W6100001",
+      null,
+      0
+    ],
+    [
+      "write",
+      "Change tracking number for #W6100001",
+      null,
+      0
+    ],
+    [
+      "ambiguous",
+      "What is the tracking number for #W6100001? #W6100002",
+      null,
+      0
+    ],
+    [
+      "malformed",
+      "What is the tracking number for #W999?",
+      null,
+      0
+    ],
+    [
+      "missing",
+      "What is the tracking number for #W6100009?",
+      null,
+      0
+    ],
+    [
+      "absent tracking",
+      "What is the tracking number for #W6100003?",
+      null,
+      1
+    ],
+    [
+      "ownership",
+      "What is the tracking number for #W6100004?",
+      null,
+      0
+    ],
+    [
+      "bad output",
+      "What is the tracking number for #W6100005?",
+      null,
+      1
+    ],
+    [
+      "unknown state",
+      "What is the tracking number for #W6100006?",
+      null,
+      0
+    ],
+    [
+      "unverified",
+      "What is the tracking number for #W6100001?",
+      null,
+      0
+    ],
+    [
+      "scope",
+      "What is the tracking number for #W6100001?",
+      null,
+      0
+    ],
+    [
+      "policy",
+      "What is the tracking number for #W6100001?",
+      null,
+      0
+    ],
+    [
+      "backend",
+      "What is the tracking number for #W6100001?",
+      null,
+      1
+    ]
+  ],
+  "records": {
+    "#W6100001": [
+      "buyer",
+      "processed",
+      "T-829"
+    ],
+    "#W6100002": [
+      "buyer",
+      "delivered",
+      "T-9417"
+    ],
+    "#W6100003": [
+      "buyer",
+      "pending",
+      null
+    ],
+    "#W6100004": [
+      "other",
+      "processed",
+      "T-000"
+    ],
+    "#W6100005": [
+      "buyer",
+      "processed",
+      123
+    ],
+    "#W6100006": [
+      "buyer",
+      "unknown",
+      "T-100"
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+# Optional live smoke only. Not part of the offline runtime.
+typesafe-sdk==0.7.6

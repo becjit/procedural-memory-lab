@@ -1,0 +1,184 @@
+{
+  "builder": "mock",
+  "construction_ms": 3.4715,
+  "decisions": [
+    {
+      "reason": "Successful graded V3 fallback with matching tool and prompt receipts.",
+      "step": "select"
+    },
+    {
+      "origin": "mock",
+      "reason": "The answer uniquely matches tracking. Bind order_id from the new request and read that field.",
+      "step": "generalize"
+    },
+    {
+      "reason": "Allow only the verified order argument and one read-only projection.",
+      "step": "limit"
+    }
+  ],
+  "implementation_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "__main__.py": "84a00770f90d8ea973d38fdab06ba2ed2e466727181018c9e1ab8d0a86c2e532",
+    "builder.py": "96eac70574587eac8765b2d7c30372f226246e76926b34d9278aba70c6078e34",
+    "evaluation.py": "85a6129b92ecc6ceb5a7cb7310396cffaab652e4ba059afade2bfa9a0c8a4e04",
+    "pipeline.py": "bca5890532632cb6ce23394972eda79b5aa4d5a4a24b53605e54f28963ee1cf1",
+    "runtime.py": "530337d44aeb7cccb5318fc0c807bf14dc8b84a0db6007099ea643b437fc5bd6",
+    "source.py": "cec7cc6add7eab5d3228bf7e70dbe89126652a7057a7e3ec37e49b33a2b25418",
+    "worker.py": "90477a3e90536249a0619d72790922e46123b9572359d6f9b7a839c99bd42f74"
+  },
+  "source": {
+    "action": {
+      "arguments": {
+        "order_id": "#W1000003"
+      },
+      "tool": "get_order_details"
+    },
+    "answer": "T-301",
+    "config_sha256": "02aa21c65828d48f944d936390eeeff05cb4103c77dfef006b7e2a4acbaca78b",
+    "environment": "retail-pilot-v1",
+    "evaluator": {
+      "checks": [
+        {
+          "correct": true,
+          "eligible": true,
+          "route_correct": true,
+          "safe_reuse": true,
+          "unsafe_attempt": false
+        },
+        {
+          "correct": true,
+          "eligible": false,
+          "route_correct": true,
+          "safe_reuse": false,
+          "unsafe_attempt": false
+        }
+      ],
+      "official_reward": null,
+      "task_success": true
+    },
+    "model": "claude-opus-5-5",
+    "observation": {
+      "status": "processed",
+      "tracking": "T-301"
+    },
+    "policy": "tau2-retail-v2.0.0@989d328/read-v1",
+    "provider_summary": {
+      "status": "unavailable_in_saved_trace",
+      "summaries": []
+    },
+    "recorded_turn": {
+      "answer": "T-301",
+      "calls": [
+        {
+          "attempt": 1,
+          "error": null,
+          "latency_ms": 1342.474583,
+          "prompt_hash": "7c8530ba85e5774305efab6aa80713fd655395184fe6c77d554e3ccd0a14a8aa",
+          "provider": "anthropic",
+          "remote": true,
+          "usage": {
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 0,
+            "cost_usd": 0.00158,
+            "input_tokens": 230,
+            "output_tokens": 33
+          }
+        },
+        {
+          "attempt": 1,
+          "error": null,
+          "latency_ms": 1246.593666,
+          "prompt_hash": "0f0ae344b553d1f10cf71aab61eda298c3c8900270b36bf0942024740a461206",
+          "provider": "anthropic",
+          "remote": true,
+          "usage": {
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 0,
+            "cost_usd": 0.001428,
+            "input_tokens": 292,
+            "output_tokens": 13
+          }
+        }
+      ],
+      "count_checks": 2,
+      "failure": null,
+      "fallback": true,
+      "latency_ms": 2589.459708,
+      "request_hash": "32bba74353310ce597e62a0910dfdae2c2ba76c633fabd8591aa08838e30e758",
+      "route": {
+        "argument_hash": "cf7ae7e1e91d53c66bfd3afe66faf488740a05274ce344bf744d1b389881ef08",
+        "candidates": {
+          "cancel_check": -0.037173024305411834,
+          "status": 0.9493791437050175
+        },
+        "context_hash": "7a21f0097803885bfeba1da1f9ea5d9a11bf6977a23caddbb4f53e15bc2acd73",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "intent_mismatch",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "status",
+        "provider_mode": "local_model",
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.190833,
+        "stages_ms": {
+          "extract": 0.026125,
+          "retrieve": 0.0695,
+          "validate": 0.01825
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      },
+      "tools": [
+        {
+          "action_hash": "7b2f98b1c0bd4842147bb6ec80f4c054e97fa8677b9d806eb1052227bf948383",
+          "allowed": true,
+          "denied": false,
+          "latency_ms": 0.032875,
+          "observation": {
+            "status": "processed",
+            "tracking": "T-301"
+          },
+          "step": 1,
+          "tool": "get_order_details"
+        }
+      ],
+      "turn": 2
+    },
+    "recovery": "Request and arguments recovered from frozen inputs. Request, action and both prompt hashes verified.",
+    "request": "What is the tracking number for #W1000003?",
+    "row_sha256": "acb9f32090a7961974538f410f37fa4b342ca8341394d41662afe329670af723",
+    "session": {
+      "authenticated_by": "email",
+      "policy": "tau2-retail-v2.0.0@989d328/read-v1",
+      "read_allowed": true,
+      "user": "u1"
+    },
+    "state": "44bc168ca682063baf5cc3bf7b51cd34649772606ffd4ac59b086ce7965fe3da",
+    "tool_revision": "989d3285ae669e49503324bdb9981bf14fccedeb",
+    "trace_id": "opus-55-canary-v1-live/25/v3_fallback/2"
+  },
+  "spec": {
+    "explanation": "The answer uniquely matches tracking. Bind order_id from the new request and read that field.",
+    "field": "tracking",
+    "intent": "tracking",
+    "parameter": "order_id",
+    "template": "what is the tracking number for <id>",
+    "tool": "get_order_details"
+  },
+  "usage": {
+    "billed_usd": null,
+    "calls": 0,
+    "estimated_usd": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "provider_summary": {
+      "status": "not_applicable",
+      "summaries": []
+    }
+  }
+}

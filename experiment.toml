@@ -1,0 +1,2 @@
+# Ignored by the offline stub. Never put credentials here.
+source_model = "claude-opus-4-6"

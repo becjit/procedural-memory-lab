@@ -1,0 +1,12 @@
+**
+!cpu_arc/
+!cpu_arc/*.py
+!data/
+!data/*.json
+!data/*.jsonl
+!experiment.toml
+!pyproject.toml
+!requirements-test.txt
+!tests/
+!tests/*.py
+**/__pycache__/

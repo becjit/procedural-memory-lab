@@ -1,0 +1,19 @@
+{
+  "by_family": {
+    "positive_divisor_count": 120,
+    "unsupported": 40
+  },
+  "by_perturbation": {
+    "both": 40,
+    "negative": 40,
+    "parameters": 40,
+    "wording": 40
+  },
+  "dev_sha256": "bb0b4f6a3da334acef7122544168246f9e6a13af5940d817daa79de7e6bcedab",
+  "dev_size": 16,
+  "generator": "cpu_arc.dataset.generate",
+  "seed": 261109891,
+  "sha256": "d7c0955e862e84eb039564943c858eeb777f79efe978161817703fd9e556c740",
+  "test_size": 160,
+  "version": "divisors-v1"
+}

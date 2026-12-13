@@ -1,0 +1,6 @@
+# Shared for all three paths. Credentials belong only in the environment.
+model = "claude-opus-4-6"
+max_tokens = 512
+timeout_seconds = 30
+retries = 1
+max_steps = 4

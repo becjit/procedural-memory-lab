@@ -1,0 +1,27 @@
+{
+  "status": [
+    "check the current order status", "where is my order", "track my order",
+    "what is the status of my order", "has my order arrived", "is it delivered",
+    "what stage is my purchase at", "give me a shipping update", "tell me the order state",
+    "show the progress of my purchase", "has it shipped yet", "order whereabouts"
+  ],
+  "return_check": [
+    "check the order for return eligibility", "can this order be returned",
+    "could I return this order", "is my purchase returnable", "are returns possible",
+    "is it eligible for a return", "would a return be allowed", "am I able to send this back",
+    "can I send my order back", "is a return still an option", "may I return it",
+    "does my purchase qualify for a return"
+  ],
+  "cancel_check": [
+    "check the order for cancellation eligibility", "can this order be cancelled",
+    "could I cancel this order", "is my purchase cancellable", "is cancellation possible",
+    "is it eligible for cancellation", "would cancellation be allowed",
+    "am I able to cancel it", "can I call off my order", "is cancellation still an option",
+    "may I cancel it", "does my purchase qualify for cancellation"
+  ],
+  "other": [
+    "make a change to my order", "refund my card", "exchange this item",
+    "update my address", "modify shipping details", "buy another item",
+    "the price is wrong", "talk to a human", "find my account", "send a replacement"
+  ]
+}

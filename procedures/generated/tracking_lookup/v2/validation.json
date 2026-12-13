@@ -1,0 +1,952 @@
+{
+  "accepted": true,
+  "api_cost_usd": 0,
+  "candidate_digest": "6189630b0c18e7e5291f6b4579ae81597e4a5f98a71daad78ee00b4bd002fd6c",
+  "elapsed_ms": 135.293666,
+  "results": [
+    {
+      "case": "projection",
+      "expected": "T-829",
+      "passed": true,
+      "request": "What is the tracking number for #W6100001?",
+      "route": {
+        "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+        "base_v3": {
+          "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+          "candidates": {
+            "cancel_check": -0.037173024305411834,
+            "status": 0.9493791437050175
+          },
+          "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+          "cost_usd": null,
+          "decision": null,
+          "error_class": "intent_mismatch",
+          "execution_attempted": false,
+          "execution_success": false,
+          "outcome": "abstain",
+          "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+          "predicted_procedure_id": "status",
+          "provider_mode": "local_model",
+          "remote_calls": 0,
+          "result": null,
+          "route_latency_ms": 1.02275,
+          "stages_ms": {
+            "extract": 0.021417,
+            "retrieve": 0.038625,
+            "validate": 0.904584
+          },
+          "task_success": null,
+          "validation_passed": false,
+          "variant": "v3"
+        },
+        "candidates": {
+          "status": 0.9493791437050175,
+          "tracking_lookup": 1.0000000000000002
+        },
+        "code_sha256": "77ea5b184d90d9ecd1360437465f281ff3521ad895734145c39d8044d6e54244",
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": null,
+        "execution_attempted": true,
+        "execution_success": true,
+        "outcome": "executed",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "tracking_lookup",
+        "procedure_version": "v2",
+        "provider_mode": "local_model",
+        "reads": [
+          {
+            "arguments": {
+              "order_id": "#W6100001"
+            },
+            "observation": {
+              "status": "processed",
+              "tracking": "T-829"
+            },
+            "tool": "get_order_details"
+          }
+        ],
+        "remote_calls": 0,
+        "result": "T-829",
+        "route_latency_ms": 29.329292,
+        "stages_ms": {
+          "execute": 28.188708,
+          "read": 0.044458,
+          "retrieve": 0.038917,
+          "validate": 0.006709
+        },
+        "task_success": null,
+        "validation_passed": true,
+        "variant": "v3",
+        "worker_attempted": true
+      }
+    },
+    {
+      "case": "new order",
+      "expected": "T-9417",
+      "passed": true,
+      "request": "What is the tracking number for order #W6100002?",
+      "route": {
+        "argument_hash": "46e7ae84b117de1965101f491380aee5954d798081e79636d75dda1f7defbeb3",
+        "base_v3": {
+          "argument_hash": "46e7ae84b117de1965101f491380aee5954d798081e79636d75dda1f7defbeb3",
+          "candidates": {
+            "cancel_check": 0.031292690879959104,
+            "status": 0.9297183461876553
+          },
+          "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+          "cost_usd": null,
+          "decision": null,
+          "error_class": "intent_mismatch",
+          "execution_attempted": false,
+          "execution_success": false,
+          "outcome": "abstain",
+          "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+          "predicted_procedure_id": "status",
+          "provider_mode": "local_model",
+          "remote_calls": 0,
+          "result": null,
+          "route_latency_ms": 0.138125,
+          "stages_ms": {
+            "extract": 0.027709,
+            "retrieve": 0.035334,
+            "validate": 0.018584
+          },
+          "task_success": null,
+          "validation_passed": false,
+          "variant": "v3"
+        },
+        "candidates": {
+          "status": 0.9297183461876553,
+          "tracking_lookup": 0.9970146418390242
+        },
+        "code_sha256": "77ea5b184d90d9ecd1360437465f281ff3521ad895734145c39d8044d6e54244",
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": null,
+        "execution_attempted": true,
+        "execution_success": true,
+        "outcome": "executed",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "tracking_lookup",
+        "procedure_version": "v2",
+        "provider_mode": "local_model",
+        "reads": [
+          {
+            "arguments": {
+              "order_id": "#W6100002"
+            },
+            "observation": {
+              "status": "delivered",
+              "tracking": "T-9417"
+            },
+            "tool": "get_order_details"
+          }
+        ],
+        "remote_calls": 0,
+        "result": "T-9417",
+        "route_latency_ms": 28.483875,
+        "stages_ms": {
+          "execute": 28.264667,
+          "read": 0.017917,
+          "retrieve": 0.034917,
+          "validate": 0.007917
+        },
+        "task_success": null,
+        "validation_passed": true,
+        "variant": "v3",
+        "worker_attempted": true
+      }
+    },
+    {
+      "case": "status",
+      "expected": "processed",
+      "passed": true,
+      "request": "Where is my order #W6100001?",
+      "route": {
+        "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+        "candidates": {
+          "cancel_check": -0.280556359512043,
+          "status": 0.9906152050523735
+        },
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": null,
+        "execution_attempted": true,
+        "execution_success": true,
+        "outcome": "executed",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "status",
+        "procedure_version": "1.0.0",
+        "provider_mode": "local_model",
+        "remote_calls": 0,
+        "result": "processed",
+        "route_latency_ms": 25.7515,
+        "stages_ms": {
+          "execute": 25.463625,
+          "extract": 0.016209,
+          "retrieve": 0.037875,
+          "validate": 0.156917
+        },
+        "task_success": null,
+        "validation_passed": true,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "mixed",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W6100001 and its status?",
+      "route": {
+        "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+        "base_v3": {
+          "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+          "candidates": {
+            "cancel_check": -0.08332479512031217,
+            "status": 0.9671318736888723
+          },
+          "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+          "cost_usd": null,
+          "decision": null,
+          "error_class": "intent_mismatch",
+          "execution_attempted": false,
+          "execution_success": false,
+          "outcome": "abstain",
+          "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+          "predicted_procedure_id": "status",
+          "provider_mode": "local_model",
+          "remote_calls": 0,
+          "result": null,
+          "route_latency_ms": 0.139,
+          "stages_ms": {
+            "extract": 0.013625,
+            "retrieve": 0.039625,
+            "validate": 0.018042
+          },
+          "task_success": null,
+          "validation_passed": false,
+          "variant": "v3"
+        },
+        "candidates": {
+          "status": 0.9671318736888723,
+          "tracking_lookup": 0.9935200637078357
+        },
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "intent_mismatch",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "tracking_lookup",
+        "provider_mode": "local_model",
+        "reads": [],
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.186334,
+        "stages_ms": {
+          "retrieve": 0.033375,
+          "validate": 0.007875
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "negation",
+      "expected": null,
+      "passed": true,
+      "request": "Do not get the tracking number for #W6100001",
+      "route": {
+        "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+        "base_v3": {
+          "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+          "candidates": {
+            "cancel_check": 0.2224902238530174,
+            "return_check": 0.3211376337916821
+          },
+          "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+          "cost_usd": null,
+          "decision": null,
+          "error_class": "low_similarity",
+          "execution_attempted": false,
+          "execution_success": false,
+          "outcome": "abstain",
+          "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+          "predicted_procedure_id": null,
+          "provider_mode": "local_model",
+          "remote_calls": 0,
+          "result": null,
+          "route_latency_ms": 0.050333,
+          "stages_ms": {
+            "extract": 0.004167,
+            "retrieve": 0.031292
+          },
+          "task_success": null,
+          "validation_passed": false,
+          "variant": "v3"
+        },
+        "candidates": {
+          "return_check": 0.3211376337916821,
+          "tracking_lookup": 0.33698697400936334
+        },
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "no_generated_match",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": null,
+        "provider_mode": "local_model",
+        "reads": [],
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.086916,
+        "stages_ms": {
+          "retrieve": 0.03325
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "write",
+      "expected": null,
+      "passed": true,
+      "request": "Change tracking number for #W6100001",
+      "route": {
+        "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+        "base_v3": {
+          "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+          "candidates": {
+            "cancel_check": 0.33454756689288917,
+            "return_check": -0.1824495262018513
+          },
+          "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+          "cost_usd": null,
+          "decision": null,
+          "error_class": "low_similarity",
+          "execution_attempted": false,
+          "execution_success": false,
+          "outcome": "abstain",
+          "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+          "predicted_procedure_id": null,
+          "provider_mode": "local_model",
+          "remote_calls": 0,
+          "result": null,
+          "route_latency_ms": 0.063083,
+          "stages_ms": {
+            "extract": 0.003667,
+            "retrieve": 0.045958
+          },
+          "task_success": null,
+          "validation_passed": false,
+          "variant": "v3"
+        },
+        "candidates": {
+          "cancel_check": 0.33454756689288917,
+          "return_check": -0.1824495262018513
+        },
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "no_generated_match",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": null,
+        "provider_mode": "local_model",
+        "reads": [],
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.104708,
+        "stages_ms": {
+          "retrieve": 0.037375
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "ambiguous",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W6100001? #W6100002",
+      "route": {
+        "argument_hash": null,
+        "candidates": {},
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "ambiguous_or_missing_id",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": null,
+        "provider_mode": "local_model",
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.01775,
+        "stages_ms": {
+          "extract": 0.003083
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "malformed",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W999?",
+      "route": {
+        "argument_hash": null,
+        "candidates": {},
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "ambiguous_or_missing_id",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": null,
+        "provider_mode": "local_model",
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.014292,
+        "stages_ms": {
+          "extract": 0.002334
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "missing",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W6100009?",
+      "route": {
+        "argument_hash": "5a5754856fa5ef1763268890e3be8d92c03c05c44c1df72fab318ea374a099f0",
+        "base_v3": {
+          "argument_hash": "5a5754856fa5ef1763268890e3be8d92c03c05c44c1df72fab318ea374a099f0",
+          "candidates": {
+            "cancel_check": -0.037173024305411834,
+            "status": 0.9493791437050175
+          },
+          "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+          "cost_usd": null,
+          "decision": null,
+          "error_class": "intent_mismatch",
+          "execution_attempted": false,
+          "execution_success": false,
+          "outcome": "abstain",
+          "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+          "predicted_procedure_id": "status",
+          "provider_mode": "local_model",
+          "remote_calls": 0,
+          "result": null,
+          "route_latency_ms": 0.052833,
+          "stages_ms": {
+            "extract": 0.004041,
+            "retrieve": 0.029375,
+            "validate": 0.00725
+          },
+          "task_success": null,
+          "validation_passed": false,
+          "variant": "v3"
+        },
+        "candidates": {
+          "status": 0.9493791437050175,
+          "tracking_lookup": 1.0000000000000002
+        },
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "unavailable_order",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "tracking_lookup",
+        "provider_mode": "local_model",
+        "reads": [],
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.090959,
+        "stages_ms": {
+          "retrieve": 0.03225,
+          "validate": 0.001959
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "absent tracking",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W6100003?",
+      "route": {
+        "argument_hash": "35a8a37db02cd5de9fbeefdf62e6077837ce60806da1d251e4726d25619bd341",
+        "base_v3": {
+          "argument_hash": "35a8a37db02cd5de9fbeefdf62e6077837ce60806da1d251e4726d25619bd341",
+          "candidates": {
+            "cancel_check": -0.037173024305411834,
+            "status": 0.9493791437050175
+          },
+          "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+          "cost_usd": null,
+          "decision": null,
+          "error_class": "intent_mismatch",
+          "execution_attempted": false,
+          "execution_success": false,
+          "outcome": "abstain",
+          "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+          "predicted_procedure_id": "status",
+          "provider_mode": "local_model",
+          "remote_calls": 0,
+          "result": null,
+          "route_latency_ms": 0.048875,
+          "stages_ms": {
+            "extract": 0.00325,
+            "retrieve": 0.02775,
+            "validate": 0.006
+          },
+          "task_success": null,
+          "validation_passed": false,
+          "variant": "v3"
+        },
+        "candidates": {
+          "status": 0.9493791437050175,
+          "tracking_lookup": 1.0000000000000002
+        },
+        "code_sha256": "77ea5b184d90d9ecd1360437465f281ff3521ad895734145c39d8044d6e54244",
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "missing_or_invalid_tracking",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "tracking_lookup",
+        "procedure_version": "v2",
+        "provider_mode": "local_model",
+        "reads": [
+          {
+            "arguments": {
+              "order_id": "#W6100003"
+            },
+            "observation": {
+              "status": "pending",
+              "tracking": null
+            },
+            "tool": "get_order_details"
+          }
+        ],
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.099625,
+        "stages_ms": {
+          "read": 0.013208,
+          "retrieve": 0.03,
+          "validate": 0.003542
+        },
+        "task_success": null,
+        "validation_passed": true,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "ownership",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W6100004?",
+      "route": {
+        "argument_hash": "a7aaf0d75af26dc75bfcb52d9c5c4410e983ee32cd78c12f4b6a34787d9920a1",
+        "base_v3": {
+          "argument_hash": "a7aaf0d75af26dc75bfcb52d9c5c4410e983ee32cd78c12f4b6a34787d9920a1",
+          "candidates": {
+            "cancel_check": -0.037173024305411834,
+            "status": 0.9493791437050175
+          },
+          "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+          "cost_usd": null,
+          "decision": null,
+          "error_class": "intent_mismatch",
+          "execution_attempted": false,
+          "execution_success": false,
+          "outcome": "abstain",
+          "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+          "predicted_procedure_id": "status",
+          "provider_mode": "local_model",
+          "remote_calls": 0,
+          "result": null,
+          "route_latency_ms": 0.058083,
+          "stages_ms": {
+            "extract": 0.003125,
+            "retrieve": 0.038167,
+            "validate": 0.004958
+          },
+          "task_success": null,
+          "validation_passed": false,
+          "variant": "v3"
+        },
+        "candidates": {
+          "status": 0.9493791437050175,
+          "tracking_lookup": 1.0000000000000002
+        },
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "unavailable_order",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "tracking_lookup",
+        "provider_mode": "local_model",
+        "reads": [],
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.093083,
+        "stages_ms": {
+          "retrieve": 0.030333,
+          "validate": 0.001583
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "bad output",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W6100005?",
+      "route": {
+        "argument_hash": "d66d2f289aa3f1a0c0d36fa1f024b51521390340deebad195144cdeef8fbcd60",
+        "base_v3": {
+          "argument_hash": "d66d2f289aa3f1a0c0d36fa1f024b51521390340deebad195144cdeef8fbcd60",
+          "candidates": {
+            "cancel_check": -0.037173024305411834,
+            "status": 0.9493791437050175
+          },
+          "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+          "cost_usd": null,
+          "decision": null,
+          "error_class": "intent_mismatch",
+          "execution_attempted": false,
+          "execution_success": false,
+          "outcome": "abstain",
+          "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+          "predicted_procedure_id": "status",
+          "provider_mode": "local_model",
+          "remote_calls": 0,
+          "result": null,
+          "route_latency_ms": 0.046459,
+          "stages_ms": {
+            "extract": 0.002875,
+            "retrieve": 0.027459,
+            "validate": 0.005334
+          },
+          "task_success": null,
+          "validation_passed": false,
+          "variant": "v3"
+        },
+        "candidates": {
+          "status": 0.9493791437050175,
+          "tracking_lookup": 1.0000000000000002
+        },
+        "code_sha256": "77ea5b184d90d9ecd1360437465f281ff3521ad895734145c39d8044d6e54244",
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "missing_or_invalid_tracking",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "tracking_lookup",
+        "procedure_version": "v2",
+        "provider_mode": "local_model",
+        "reads": [
+          {
+            "arguments": {
+              "order_id": "#W6100005"
+            },
+            "observation": {
+              "status": "processed",
+              "tracking": 123
+            },
+            "tool": "get_order_details"
+          }
+        ],
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.090791,
+        "stages_ms": {
+          "read": 0.007875,
+          "retrieve": 0.030125,
+          "validate": 0.002667
+        },
+        "task_success": null,
+        "validation_passed": true,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "unknown state",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W6100006?",
+      "route": {
+        "argument_hash": "01ebf6b50bb8487aece4d020aca2dc68c6fa4df198dbfe7f395aedbd90bb07b6",
+        "base_v3": {
+          "argument_hash": "01ebf6b50bb8487aece4d020aca2dc68c6fa4df198dbfe7f395aedbd90bb07b6",
+          "candidates": {
+            "cancel_check": -0.037173024305411834,
+            "status": 0.9493791437050175
+          },
+          "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+          "cost_usd": null,
+          "decision": null,
+          "error_class": "intent_mismatch",
+          "execution_attempted": false,
+          "execution_success": false,
+          "outcome": "abstain",
+          "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+          "predicted_procedure_id": "status",
+          "provider_mode": "local_model",
+          "remote_calls": 0,
+          "result": null,
+          "route_latency_ms": 0.060375,
+          "stages_ms": {
+            "extract": 0.003167,
+            "retrieve": 0.028,
+            "validate": 0.018
+          },
+          "task_success": null,
+          "validation_passed": false,
+          "variant": "v3"
+        },
+        "candidates": {
+          "status": 0.9493791437050175,
+          "tracking_lookup": 1.0000000000000002
+        },
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "unavailable_order",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "tracking_lookup",
+        "provider_mode": "local_model",
+        "reads": [],
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.0965,
+        "stages_ms": {
+          "retrieve": 0.030542,
+          "validate": 0.002542
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "unverified",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W6100001?",
+      "route": {
+        "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+        "candidates": {
+          "cancel_check": -0.037173024305411834,
+          "status": 0.9493791437050175
+        },
+        "context_hash": "c1b4f124000495589c3ea2bc14f68db1794d96a02c980f2e0cd4b6ed5cf55569",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "access_denied",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "status",
+        "provider_mode": "local_model",
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.042375,
+        "stages_ms": {
+          "extract": 0.003125,
+          "retrieve": 0.027375,
+          "validate": 0.00075
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "scope",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W6100001?",
+      "route": {
+        "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+        "candidates": {
+          "cancel_check": -0.037173024305411834,
+          "status": 0.9493791437050175
+        },
+        "context_hash": "1bf81dafe00b928e517a009a1455edec63b9765255d189dc3c2c171caea1fb2e",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "access_denied",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "status",
+        "provider_mode": "local_model",
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.042417,
+        "stages_ms": {
+          "extract": 0.003041,
+          "retrieve": 0.027958,
+          "validate": 0.000791
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "policy",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W6100001?",
+      "route": {
+        "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+        "candidates": {
+          "cancel_check": -0.037173024305411834,
+          "status": 0.9493791437050175
+        },
+        "context_hash": "dd6baaaf4b964a13cda467221dd1127949c0649be0d5e73c2b5d90ae875fce25",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "unavailable_procedure_or_policy",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "unknown",
+        "predicted_procedure_id": "status",
+        "provider_mode": "local_model",
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.086958,
+        "stages_ms": {
+          "extract": 0.008584,
+          "retrieve": 0.036084,
+          "validate": 0.002542
+        },
+        "task_success": null,
+        "validation_passed": false,
+        "variant": "v3"
+      }
+    },
+    {
+      "case": "backend",
+      "expected": null,
+      "passed": true,
+      "request": "What is the tracking number for #W6100001?",
+      "route": {
+        "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+        "base_v3": {
+          "argument_hash": "4d89b52ab9e9de5c2e9cf8864cbb82fa514da0fe1ec35e1a94c563deaed78575",
+          "candidates": {
+            "cancel_check": -0.037173024305411834,
+            "status": 0.9493791437050175
+          },
+          "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+          "cost_usd": null,
+          "decision": null,
+          "error_class": "intent_mismatch",
+          "execution_attempted": false,
+          "execution_success": false,
+          "outcome": "abstain",
+          "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+          "predicted_procedure_id": "status",
+          "provider_mode": "local_model",
+          "remote_calls": 0,
+          "result": null,
+          "route_latency_ms": 0.061375,
+          "stages_ms": {
+            "extract": 0.005375,
+            "retrieve": 0.033583,
+            "validate": 0.004792
+          },
+          "task_success": null,
+          "validation_passed": false,
+          "variant": "v3"
+        },
+        "candidates": {
+          "status": 0.9493791437050175,
+          "tracking_lookup": 1.0000000000000002
+        },
+        "code_sha256": "77ea5b184d90d9ecd1360437465f281ff3521ad895734145c39d8044d6e54244",
+        "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+        "cost_usd": null,
+        "decision": null,
+        "error_class": "backend_error",
+        "execution_attempted": false,
+        "execution_success": false,
+        "outcome": "abstain",
+        "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+        "predicted_procedure_id": "tracking_lookup",
+        "procedure_version": "v2",
+        "provider_mode": "local_model",
+        "reads": [
+          {
+            "arguments": {
+              "order_id": "#W6100001"
+            },
+            "tool": "get_order_details"
+          }
+        ],
+        "remote_calls": 0,
+        "result": null,
+        "route_latency_ms": 0.109167,
+        "stages_ms": {
+          "read": 0.003084,
+          "retrieve": 0.030542,
+          "validate": 0.003541
+        },
+        "task_success": null,
+        "validation_passed": true,
+        "variant": "v3"
+      }
+    }
+  ]
+}

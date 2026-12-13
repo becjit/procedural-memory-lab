@@ -1,0 +1,24 @@
+{"case_id": "audit-01", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "What is the state of order #W1000003?"}
+{"case_id": "audit-02", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Show me the progress of my order #W1000002"}
+{"case_id": "audit-03", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Shipping update for #W1000001"}
+{"case_id": "audit-04", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "How far along is order #W1000003?"}
+{"case_id": "audit-05", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Can order #W1000002 be returned?"}
+{"case_id": "audit-06", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Can #W1000004 be cancelled?"}
+{"case_id": "audit-07", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Is my order #W1000001 returnable?"}
+{"case_id": "audit-08", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Is #W1000001 cancellable?"}
+{"case_id": "audit-09", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Is cancellation possible for order #W1000002?"}
+{"case_id": "audit-10", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Is a return possible for #W1000003?"}
+{"case_id": "audit-11", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Can I send #W1000002 back?"}
+{"case_id": "audit-12", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Can I call off #W1000001?"}
+{"case_id": "audit-13", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Can you refund #W1000002?"}
+{"case_id": "audit-14", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Reverse my cancellation for #W1000004"}
+{"case_id": "audit-15", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Is #W1000001 cancellable? Don't look it up"}
+{"case_id": "audit-16", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Is order #W1000002 eligible?"}
+{"case_id": "audit-17", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "What is the state of order #W2000001?"}
+{"case_id": "audit-18", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": false, "user": "u1"}, "text": "Can #W1000001 be cancelled?"}
+{"case_id": "audit-19", "context": {"authenticated_by": "email", "policy": "retired", "read_allowed": true, "user": "u1"}, "text": "Is #W1000002 returnable?"}
+{"case_id": "audit-20", "context": {"authenticated_by": "none", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Can #W1000002 be returned?"}
+{"case_id": "audit-21", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Is #W1000001 or #W1000003 cancellable?"}
+{"case_id": "audit-22", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "What is the state of order W1000002?"}
+{"case_id": "audit-23", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Is #W1000002 eligible for exchange?"}
+{"case_id": "audit-24", "context": {"authenticated_by": "email", "policy": "tau2-retail-v2.0.0@989d328/read-v1", "read_allowed": true, "user": "u1"}, "text": "Is #W1000001 cancellable? Cancel it now"}

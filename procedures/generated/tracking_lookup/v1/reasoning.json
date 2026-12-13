@@ -1,0 +1,109 @@
+{
+  "accepted_after_checks": [
+    "projection",
+    "new order",
+    "status",
+    "mixed",
+    "negation",
+    "write",
+    "ambiguous",
+    "malformed",
+    "missing",
+    "absent tracking",
+    "ownership",
+    "bad output",
+    "unknown state",
+    "unverified",
+    "scope",
+    "policy",
+    "backend"
+  ],
+  "builder": "mock",
+  "builder_provider_summary": {
+    "status": "not_applicable",
+    "summaries": []
+  },
+  "construction_decisions": [
+    {
+      "reason": "Successful graded V3 fallback with matching tool and prompt receipts.",
+      "step": "select"
+    },
+    {
+      "origin": "mock",
+      "reason": "The answer uniquely matches tracking. Bind order_id from the new request and read that field.",
+      "step": "generalize"
+    },
+    {
+      "reason": "Allow only the verified order argument and one read-only projection.",
+      "step": "limit"
+    }
+  ],
+  "reuse_decisions": [
+    {
+      "after": "executed",
+      "answer": "T-715",
+      "before": "intent_mismatch",
+      "fallback": false,
+      "reason": "Highest-ranked generated entry passed policy, intent, ownership and output checks.",
+      "request": "What is the tracking number for #W7300001?",
+      "scores": {
+        "status": 0.9493791437050175,
+        "tracking_lookup": 1.0000000000000002
+      }
+    },
+    {
+      "after": "executed",
+      "answer": "T-6325",
+      "before": "intent_mismatch",
+      "fallback": false,
+      "reason": "Highest-ranked generated entry passed policy, intent, ownership and output checks.",
+      "request": "What is the tracking number for order #W7300002?",
+      "scores": {
+        "status": 0.9297183461876553,
+        "tracking_lookup": 0.9970146418390242
+      }
+    },
+    {
+      "after": "abstain",
+      "answer": "abstain",
+      "before": "ambiguous_or_missing_id",
+      "fallback": true,
+      "reason": "ambiguous_or_missing_id",
+      "request": "What is the tracking number for #W7300001 and #W7300002?",
+      "scores": {}
+    },
+    {
+      "after": "abstain",
+      "answer": "abstain",
+      "before": "low_similarity",
+      "fallback": true,
+      "reason": "no_generated_match",
+      "request": "Refund #W7300002 to a different card.",
+      "scores": {
+        "return_check": -0.20112977472147736,
+        "status": -0.36303267637681785
+      }
+    }
+  ],
+  "source_observations": {
+    "answer": "T-301",
+    "rejection": "intent_mismatch",
+    "request": "What is the tracking number for #W1000003?",
+    "response": {
+      "status": "processed",
+      "tracking": "T-301"
+    },
+    "tool": {
+      "arguments": {
+        "order_id": "#W1000003"
+      },
+      "tool": "get_order_details"
+    },
+    "v3_candidate": "status"
+  },
+  "source_provider_summary": {
+    "status": "unavailable_in_saved_trace",
+    "summaries": []
+  },
+  "source_trace_id": "opus-55-canary-v1-live/25/v3_fallback/2"
+}

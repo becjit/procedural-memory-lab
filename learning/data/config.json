@@ -1,0 +1,75 @@
+{
+  "canary_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "__main__.py": "d71dc7120180266030c7b990ae409873fd3b5ba2ff93c2ffd5ecdb31f4b51e84",
+    "guard.py": "2f3bdfe79e625fee799b0e072eea6e2e37a6018b5401669f5ab51a947bbb0ec9",
+    "transport.py": "5bc45eaa4e8fe654115b61f25b32197a95b958db3f65d3b1573f9ede0d941551"
+  },
+  "cap_usd": 5.0,
+  "effort": "low",
+  "initial_states": {
+    "11": "44bc168ca682063baf5cc3bf7b51cd34649772606ffd4ac59b086ce7965fe3da",
+    "25": "44bc168ca682063baf5cc3bf7b51cd34649772606ffd4ac59b086ce7965fe3da"
+  },
+  "input_sha256": {
+    "m2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "m2/__main__.py": "d3b0a5150efbceabbfb47231220bb73d3f1da0e1066b5489f13b98240a4dc28c",
+    "m2/data/encoder.json": "793f24886ce7188c2b32383dd7aa13f0694d52005e7a378f958a8073ef1eb8e4",
+    "m2/decision.py": "a8d37da4a4bfe284fee85f8e3663455b64b6b5667c45db36238f36032808089e",
+    "m2/embedding.py": "8ddb5ed95a75001d73d1c50f3405e9b706b0df19fedf5f619ab0622921de144f",
+    "m2/evaluation.py": "9fc14d9fec0974a00788501e458845c36d82a054d1afdcb0d3de5807446ca6ac",
+    "m2/retail.py": "d22d2573ed7fcbd4b9be35fd1fc8e04aee4de248040df7f91ddbf6b88e35e24c",
+    "m2/router.py": "cecfbacafe48f6fad62d19a3a301f0b8d8f8a30a373a9e06b043a114c632451d",
+    "m2/train.py": "8676b804c631128795b96aa1e4c358de4f51a1785225d2c4b7af732e5c582ede",
+    "m2/worker.py": "728b6c4e7eac1895723975abcff114ff26916ea38a8f331ef456b404eb17e570",
+    "pilot.toml": "f252eba48e5cbffcd5cc9e3c9b98d84e3bf8b4888a65b8e63614c36774f5f502",
+    "pilot/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pilot/__main__.py": "079b98090761dd6b3d00b18bb41cbc19abcf2347992416427b97fa8efd00b65c",
+    "pilot/contracts.py": "33d91efdacfef57c40a66913acba4175c04129656f80a47765947b3ca046cad7",
+    "pilot/data/expectations.json": "c897b4fab74828519a93245e009a6311ad13b85c005efaf383dcdde9b0436a14",
+    "pilot/data/retail.json": "47a91893e8d610bb924f1df50da99fd72aafa1eb99abb716d80f7ed67bd91beb",
+    "pilot/providers.py": "5667f0879f3c61e468c07797130756b80a8d01a6390caa12b60fe69ad7de36fe",
+    "pilot/report.py": "733c4b8c59efd04c0b82d772ea3c855cb990fd1d5e1e89bb29cd99e82ba7f877",
+    "pilot/retail.py": "86a5803160be7ba5511284dea7cc77f468442b2da0f91556d6e85ba7d0160b9f",
+    "pilot/runner.py": "b8a4c0e8e6eec0fc0e6793da5a6f4fc69e1cd7039d13784e8c286578bca3e137",
+    "pilot/tau.py": "2e314fe43410ccc10b872f25115329e71bf08ba05cc86fb448440b845156b755",
+    "procedural_memory_m2_handoff/tools/score_results.py": "d9205494ec56882ca6eea6fa69bf4c400880e9f8ce608cb6cb43811f40b5c976"
+  },
+  "jev_enabled": false,
+  "kind": "frozen_synthetic_retail_canary",
+  "llm": "anthropic",
+  "max_calls_per_task": 8,
+  "max_calls_per_task_mode": 4,
+  "max_count_checks": 16,
+  "max_input_count_estimate": 2048,
+  "max_input_tokens_per_call": 4096,
+  "max_input_tokens_per_task": 32768,
+  "max_messages": 16,
+  "max_output_tokens_per_task": 8192,
+  "max_payload_bytes": 2048,
+  "maximum_reserved_usd": 0.589824,
+  "modes": [
+    "llm_only",
+    "v3_fallback"
+  ],
+  "price_checked": "2026-12-13",
+  "price_source": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "price_usd_per_million": {
+    "input": 4,
+    "output": 20
+  },
+  "python": "3.11.11",
+  "run_id": "opus-55-canary-v1-live",
+  "service_tier": "standard_only",
+  "settings": {
+    "max_steps": 2,
+    "max_tokens": 1024,
+    "model": "claude-opus-5-5",
+    "retries": 0,
+    "timeout_seconds": 30
+  },
+  "task_ids": [
+    "11",
+    "25"
+  ]
+}

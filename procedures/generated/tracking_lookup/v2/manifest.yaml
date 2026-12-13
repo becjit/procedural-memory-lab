@@ -1,0 +1,49 @@
+{
+  "allowed_tools": [
+    "get_order_details"
+  ],
+  "description": "what is the tracking number for <id>",
+  "entrypoint": "procedure.py:run",
+  "id": "tracking_lookup",
+  "parameters_schema": {
+    "additionalProperties": false,
+    "properties": {
+      "order_id": {
+        "pattern": "^#W[0-9]{7}$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "order_id"
+    ],
+    "type": "object"
+  },
+  "permissions": [
+    "own_order:read"
+  ],
+  "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+  "preconditions": [
+    "verified identity",
+    "own order",
+    "explicit read scope",
+    "unambiguous read intent",
+    "current policy and known order state",
+    "tracking number present"
+  ],
+  "result_schema": {
+    "pattern": "^T-[0-9]{3,12}$",
+    "type": "string"
+  },
+  "source_trace_id": "opus-55-canary-v1-live/25/v3_fallback/2",
+  "supported_intents": [
+    "tracking"
+  ],
+  "unsupported_operations": [
+    "order status",
+    "changes",
+    "multiple intents",
+    "other users"
+  ],
+  "validation_status": "validated",
+  "version": "v2"
+}
