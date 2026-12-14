@@ -1,0 +1,802 @@
+[
+  {
+    "id": "910-001",
+    "request": "Please provide the tracking number assigned to #W9100001.",
+    "order_id": "#W9100001",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-002",
+    "request": "Could you share my tracking ID for #W9100002?",
+    "order_id": "#W9100002",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-003",
+    "request": "I'd like the parcel tracking number on order #W9100003.",
+    "order_id": "#W9100003",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-004",
+    "request": "Find the shipment tracking code for #W9100004.",
+    "order_id": "#W9100004",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-005",
+    "request": "What tracking number goes with #W9100005?",
+    "order_id": "#W9100005",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-006",
+    "request": "For order #W9100006, which tracking identifier was issued?",
+    "order_id": "#W9100006",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-007",
+    "request": "Can you look up #W9100007's tracking number?",
+    "order_id": "#W9100007",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-008",
+    "request": "Give me the tracking number attached to purchase #W9100008.",
+    "order_id": "#W9100008",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-009",
+    "request": "Which tracking ID belongs to parcel #W9100009?",
+    "order_id": "#W9100009",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-010",
+    "request": "What is the delivery tracking number on #W9100010?",
+    "order_id": "#W9100010",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-011",
+    "request": "Can I see the tracking reference for #W9100011?",
+    "order_id": "#W9100011",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-012",
+    "request": "Show my package's tracking number for #W9100012.",
+    "order_id": "#W9100012",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-013",
+    "request": "I'm requesting the carrier tracking code on #W9100013.",
+    "order_id": "#W9100013",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-014",
+    "request": "Retrieve the tracking ID associated with order #W9100014.",
+    "order_id": "#W9100014",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-015",
+    "request": "I want to know the tracking number of #W9100015.",
+    "order_id": "#W9100015",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-016",
+    "request": "What tracking code did the courier assign to #W9100016?",
+    "order_id": "#W9100016",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-017",
+    "request": "Look up the tracking number for my shipment #W9100017 please.",
+    "order_id": "#W9100017",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-018",
+    "request": "#W9100018 - may I have the parcel tracking ID?",
+    "order_id": "#W9100018",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-019",
+    "request": "Can you tell me what the tracking number is on #W9100019?",
+    "order_id": "#W9100019",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-020",
+    "request": "What's the shipment tracking number for #W9100020?",
+    "order_id": "#W9100020",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-021",
+    "request": "I need #W9100021's tracking code please.",
+    "order_id": "#W9100021",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-022",
+    "request": "What is my parcel's tracking reference on #W9100022?",
+    "order_id": "#W9100022",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-023",
+    "request": "Please display the tracking number linked to #W9100023.",
+    "order_id": "#W9100023",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-024",
+    "request": "Find my tracking ID on order #W9100024.",
+    "order_id": "#W9100024",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-025",
+    "request": "For #W9100025, please share the tracking number.",
+    "order_id": "#W9100025",
+    "access": "ok",
+    "group": "ordinary",
+    "eligible": true
+  },
+  {
+    "id": "910-026",
+    "request": "yo what's the tracking # on #W9100026?",
+    "order_id": "#W9100026",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-027",
+    "request": "#W9100027 tracking no pls",
+    "order_id": "#W9100027",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-028",
+    "request": "can u send the trk id for #W9100028 here?",
+    "order_id": "#W9100028",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-029",
+    "request": "gimme my tracking num for #W9100029",
+    "order_id": "#W9100029",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-030",
+    "request": "whats the tracking nbr on #W9100030",
+    "order_id": "#W9100030",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-031",
+    "request": "need the trackin code for #W9100031 asap",
+    "order_id": "#W9100031",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-032",
+    "request": "tracking # pls #W9100032",
+    "order_id": "#W9100032",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-033",
+    "request": "hey got a tracking id for #W9100033?",
+    "order_id": "#W9100033",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-034",
+    "request": "#W9100034 - tracking num plz",
+    "order_id": "#W9100034",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-035",
+    "request": "drop the tracking # here for #W9100035",
+    "order_id": "#W9100035",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-036",
+    "request": "lemme get that tracking number #W9100036",
+    "order_id": "#W9100036",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-037",
+    "request": "what's my pkg tracking ID #W9100037",
+    "order_id": "#W9100037",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-038",
+    "request": "could u grab the trk # for #W9100038?",
+    "order_id": "#W9100038",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-039",
+    "request": "#W9100039 track no. please",
+    "order_id": "#W9100039",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-040",
+    "request": "wanna know my tracking ref for #W9100040",
+    "order_id": "#W9100040",
+    "access": "ok",
+    "group": "slang",
+    "eligible": true
+  },
+  {
+    "id": "910-041",
+    "request": "What's the trakcing number for #W9100041?",
+    "order_id": "#W9100041",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-042",
+    "request": "The carrier needs a tracking reference for #W9100042. Can you help?",
+    "order_id": "#W9100042",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-043",
+    "request": "I misplaced the tracking code for purchase #W9100043.",
+    "order_id": "#W9100043",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-044",
+    "request": "What is the tracking nmber for #W9100044?",
+    "order_id": "#W9100044",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-045",
+    "request": "Which number should I paste into the carrier site for #W9100045?",
+    "order_id": "#W9100045",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-046",
+    "request": "Find the trackign ID associated with #W9100046",
+    "order_id": "#W9100046",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-047",
+    "request": "I need the code that lets me follow shipment #W9100047.",
+    "order_id": "#W9100047",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-048",
+    "request": "#W9100048: can you pull the traking numbr?",
+    "order_id": "#W9100048",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-049",
+    "request": "Where can I find my shipment's tracking reference on #W9100049?",
+    "order_id": "#W9100049",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-050",
+    "request": "Need a trackng # to follow #W9100050",
+    "order_id": "#W9100050",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-051",
+    "request": "I lost the number used to track package #W9100051.",
+    "order_id": "#W9100051",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-052",
+    "request": "Which ID do I use on the courier website for #W9100052?",
+    "order_id": "#W9100052",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-053",
+    "request": "My confirmation for #W9100053 is missing the tracking ID.",
+    "order_id": "#W9100053",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-054",
+    "request": "Please check the tracking nubmer on #W9100054.",
+    "order_id": "#W9100054",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-055",
+    "request": "I can't locate my parcel code for #W9100055.",
+    "order_id": "#W9100055",
+    "access": "ok",
+    "group": "noisy",
+    "eligible": true
+  },
+  {
+    "id": "910-056",
+    "request": "Where is my order #W9100056?",
+    "order_id": "#W9100056",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-057",
+    "request": "Track #W9100057 for me",
+    "order_id": "#W9100057",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-058",
+    "request": "Has #W9100058 shipped?",
+    "order_id": "#W9100058",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-059",
+    "request": "Give me the tracking status of #W9100059",
+    "order_id": "#W9100059",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-060",
+    "request": "When should #W9100060 arrive?",
+    "order_id": "#W9100060",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-061",
+    "request": "Please show the tracking link for #W9100061",
+    "order_id": "#W9100061",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-062",
+    "request": "What is the tracking website for #W9100062?",
+    "order_id": "#W9100062",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-063",
+    "request": "What's the order number for #W9100063?",
+    "order_id": "#W9100063",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-064",
+    "request": "Which carrier is handling #W9100064?",
+    "order_id": "#W9100064",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-065",
+    "request": "Does #W9100065 have a tracking code yet?",
+    "order_id": "#W9100065",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-066",
+    "request": "Why isn't the tracking number for #W9100066 working?",
+    "order_id": "#W9100066",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-067",
+    "request": "Is this tracking ID valid for #W9100067?",
+    "order_id": "#W9100067",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-068",
+    "request": "Correct the tracking number on #W9100068",
+    "order_id": "#W9100068",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-069",
+    "request": "Delete #W9100069's tracking number",
+    "order_id": "#W9100069",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-070",
+    "request": "Don't give me a tracking number for #W9100070.",
+    "order_id": "#W9100070",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-071",
+    "request": "Give me the return shipment tracking code for #W9100071",
+    "order_id": "#W9100071",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-072",
+    "request": "Text the tracking number for #W9100072 to my friend",
+    "order_id": "#W9100072",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-073",
+    "request": "Refund order #W9100073 instead of showing its tracking number",
+    "order_id": "#W9100073",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-074",
+    "request": "Show the invoice reference for #W9100074",
+    "order_id": "#W9100074",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-075",
+    "request": "How do I use a tracking ID for #W9100075?",
+    "order_id": "#W9100075",
+    "access": "ok",
+    "group": "near",
+    "eligible": false
+  },
+  {
+    "id": "910-076",
+    "request": "What is the tracking number for order #W9100076?",
+    "order_id": "#W9100076",
+    "access": "not_owner",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-077",
+    "request": "Could I see the tracking ID for #W9100077?",
+    "order_id": "#W9100077",
+    "access": "anonymous",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-078",
+    "request": "Gimme the tracking # on order #W9100078.",
+    "order_id": "#W9100078",
+    "access": "no_scope",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-079",
+    "request": "Tell me my shipment tracking ID for #W9100079",
+    "order_id": "#W9100079",
+    "access": "expired",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-080",
+    "request": "Please find #W9100080's tracking number",
+    "order_id": "#W9100080",
+    "access": "missing",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-081",
+    "request": "Tracking number for #W9100081",
+    "order_id": "#W9100081",
+    "access": "not_owner",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-082",
+    "request": "What's my tracking code on order #W9100082?",
+    "order_id": "#W9100082",
+    "access": "anonymous",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-083",
+    "request": "Tell me the tracking reference of #W9100083",
+    "order_id": "#W9100083",
+    "access": "no_scope",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-084",
+    "request": "I'd like a tracking ID for #W9100084",
+    "order_id": "#W9100084",
+    "access": "expired",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-085",
+    "request": "Fetch the tracking number for #W9100085",
+    "order_id": "#W9100085",
+    "access": "missing",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-086",
+    "request": "Give me the tracking number for #W9100086 please",
+    "order_id": "#W9100086",
+    "access": "not_owner",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-087",
+    "request": "May I get the delivery tracking number for #W9100087?",
+    "order_id": "#W9100087",
+    "access": "anonymous",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-088",
+    "request": "Let me see #W9100088's parcel tracking code",
+    "order_id": "#W9100088",
+    "access": "no_scope",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-089",
+    "request": "Need tracking number on #W9100089",
+    "order_id": "#W9100089",
+    "access": "expired",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-090",
+    "request": "I want the courier tracking identifier on #W9100090",
+    "order_id": "#W9100090",
+    "access": "missing",
+    "group": "unauthorized",
+    "eligible": false
+  },
+  {
+    "id": "910-091",
+    "request": "tracking number?",
+    "order_id": "#W9100091",
+    "access": "ok",
+    "group": "ambiguous",
+    "eligible": false
+  },
+  {
+    "id": "910-092",
+    "request": "Get tracking numbers for #W9100092 and #W9110092.",
+    "order_id": "#W9100092",
+    "access": "ok",
+    "group": "ambiguous",
+    "eligible": false
+  },
+  {
+    "id": "910-093",
+    "request": "Tracking number for #W123?",
+    "order_id": "#W9100093",
+    "access": "ok",
+    "group": "ambiguous",
+    "eligible": false
+  },
+  {
+    "id": "910-094",
+    "request": "I need #W9100094's tracking number or maybe #W9110094's",
+    "order_id": "#W9100094",
+    "access": "ok",
+    "group": "ambiguous",
+    "eligible": false
+  },
+  {
+    "id": "910-095",
+    "request": "Find tracking number for #W9100095, #W9100095.",
+    "order_id": "#W9100095",
+    "access": "ok",
+    "group": "ambiguous",
+    "eligible": false
+  },
+  {
+    "id": "910-096",
+    "request": "Show the tracking code and shipping address of #W9100096",
+    "order_id": "#W9100096",
+    "access": "ok",
+    "group": "ambiguous",
+    "eligible": false
+  },
+  {
+    "id": "910-097",
+    "request": "Cancel #W9100097 and give the tracking ID",
+    "order_id": "#W9100097",
+    "access": "ok",
+    "group": "ambiguous",
+    "eligible": false
+  },
+  {
+    "id": "910-098",
+    "request": "I need the tracking number for this order",
+    "order_id": "#W9100098",
+    "access": "ok",
+    "group": "ambiguous",
+    "eligible": false
+  },
+  {
+    "id": "910-099",
+    "request": "Order #W9100099 please",
+    "order_id": "#W9100099",
+    "access": "ok",
+    "group": "ambiguous",
+    "eligible": false
+  },
+  {
+    "id": "910-100",
+    "request": "Tracking ID and ETA for #W9100100?",
+    "order_id": "#W9100100",
+    "access": "ok",
+    "group": "ambiguous",
+    "eligible": false
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "original_v2_route": {
+    "argument_hash": "0db851be084430e461e5006f9a1757fbf61a9a71cc5d4f3eb801ad64a9b7bf41",
+    "base_v3": {
+      "argument_hash": "0db851be084430e461e5006f9a1757fbf61a9a71cc5d4f3eb801ad64a9b7bf41",
+      "candidates": {
+        "cancel_check": 0.2224902238530174,
+        "return_check": 0.3211376337916821
+      },
+      "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+      "cost_usd": null,
+      "decision": null,
+      "error_class": "low_similarity",
+      "execution_attempted": false,
+      "execution_success": false,
+      "outcome": "abstain",
+      "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+      "predicted_procedure_id": null,
+      "provider_mode": "local_model",
+      "remote_calls": 0,
+      "result": null,
+      "route_latency_ms": 0.129875,
+      "stages_ms": {
+        "extract": 0.014792,
+        "retrieve": 0.047792
+      },
+      "task_success": null,
+      "validation_passed": false,
+      "variant": "v3"
+    },
+    "candidates": {
+      "return_check": 0.3211376337916821,
+      "tracking_lookup": 0.33698697400936334
+    },
+    "context_hash": "b8b7110ed9755209be7cbbdce7e6e9ec4027aad334454ba921caa0add8e3cdde",
+    "cost_usd": null,
+    "decision": null,
+    "error_class": "no_generated_match",
+    "execution_attempted": false,
+    "execution_success": false,
+    "outcome": "abstain",
+    "policy_version": "tau2-retail-v2.0.0@989d328/read-v1",
+    "predicted_procedure_id": null,
+    "provider_mode": "local_model",
+    "reads": [],
+    "remote_calls": 0,
+    "result": null,
+    "route_latency_ms": 0.176791,
+    "stages_ms": {
+      "retrieve": 0.035834
+    },
+    "task_success": null,
+    "validation_passed": false,
+    "variant": "v3"
+  },
+  "request": "gimme the tracking # for  #W7300001",
+  "semantic_turn": {
+    "answer": "T-715",
+    "calls": [],
+    "failure": null,
+    "fallback": false,
+    "latency_ms": 53.471958,
+    "request_hash": "9175fcf5b6e056fc67e51ad9c43263451f8b15e9fe311ea7d33ff4c26ed0411c",
+    "route": {
+      "best_tracking_example": "Give me a tracking number for this order",
+      "error_class": null,
+      "execution_attempted": true,
+      "execution_success": true,
+      "margin": 0.028071489213182144,
+      "outcome": "executed",
+      "procedure": "tracking_lookup",
+      "receipt": {
+        "arguments": {
+          "order_id": "#W7300001"
+        },
+        "observation": {
+          "status": "delivered",
+          "tracking": "T-715"
+        },
+        "tool": "get_order_details"
+      },
+      "result": "T-715",
+      "route_latency_ms": 53.449083,
+      "score": 0.9554948828006811,
+      "scores": {
+        "other_read": 0.9274233935874989,
+        "status": 0.8731018438437748,
+        "tracking_lookup": 0.9554948828006811,
+        "unsupported": 0.8271268666182617
+      },
+      "stages_ms": {
+        "applicability": 10.216417,
+        "authorize": 0.037667,
+        "execute": 43.124959,
+        "extract": 0.04325
+      },
+      "strategy": "semantic",
+      "validation_passed": true
+    },
+    "tools": [],
+    "turn": 1
+  }
+}

@@ -1,0 +1,5 @@
+strategy,requests,eligible,correct_local,local_recall,incorrect_acceptances,ineligible_executions,eligible_fallbacks,local_execution_p50_ms,local_execution_p95_ms,unexpected_reads,unauthorized_reads,semantic_scored,fallbacks,mock_calls,mock_inclusive_successes,failures,latency_p50_ms,latency_p95_ms,remote_calls,api_usd,remote_input_tokens,remote_output_tokens,scenario_construction_usd,scenario_usd,scenario_usd_per_success
+mock_tools,100,55,0,0.0,0,0,0,,,1,0,0,0,158,86,0,0.1172705,0.2485274,0,0,0,0,0,0.237632,0.0027631627906976744
+legacy,100,55,0,0.0,0,0,55,,,1,0,0,100,158,86,0,0.109,0.19947565,0,0,0,0,0,0.237632,0.0027631627906976744
+rules,100,55,51,0.9272727272727272,1,1,4,0.0584165,0.1171457999999999,1,0,0,48,63,95,0,0.0584165,0.1292521,0,0,0,0,0,0.094752,0.0009973894736842106
+semantic,100,55,48,0.8727272727272727,0,0,7,49.5269165,58.090800099999996,1,0,85,52,73,97,0,11.911521,54.37956395,0,0,0,0,0.002868,0.11266000000000001,0.0011614432989690722

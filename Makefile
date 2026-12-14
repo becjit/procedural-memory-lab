@@ -65,3 +65,24 @@ docker-learning:
 	docker run --rm --network none --cpus=1 --memory=512m --pids-limit=32 \
 		--read-only --cap-drop ALL --security-opt no-new-privileges \
 		--user "$$(id -u):$$(id -g)" -v "$$run:/app/artifacts" cpu-arc:learning
+
+.PHONY: test-semantic semantic-benchmark
+test-semantic:
+	$(PYTHON) -m cpu_arc.dataset
+	$(PYTHON) -m pytest -q tests procedural_memory_m2_handoff/tests pilot_tests canary_tests learning_tests semantic_tests
+
+semantic-benchmark:
+	$(PYTHON) -m semantic --model bge
+
+.PHONY: docker-semantic
+docker-semantic:
+	docker build --progress=plain -f Dockerfile.learning -t cpu-arc:learning .
+	mkdir -p artifacts
+	@set -e; run=$$(mktemp -d "$$PWD/artifacts/semantic-docker-XXXXXX"); \
+	echo "$$run"; \
+	docker run --rm --network none --cpus=1 --memory=512m --pids-limit=32 \
+		--read-only --cap-drop ALL --security-opt no-new-privileges \
+		--user "$$(id -u):$$(id -g)" -v "$$PWD/semantic:/app/semantic:ro" \
+		-v "$$PWD/procedures/generated/tracking_lookup/v2:/app/procedures/generated/tracking_lookup/v2:ro" \
+		-v "$$run:/app/artifacts" --entrypoint python cpu-arc:learning \
+		-m semantic --model lexical --output /app/artifacts/results

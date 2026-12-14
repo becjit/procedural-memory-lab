@@ -1,0 +1,43 @@
+{
+  "data_sha256": {
+    "development": "56688c0c3ee234a02c917c3561e946a3d2e13d1be6aa37dd83b6e8f3b61b8830",
+    "heldout": "634ddd940033b4311b4ca42223138bab4249283a26d608d38c467ac70c7efb7c"
+  },
+  "fallback": "mock",
+  "model": {
+    "device": "cpu",
+    "model": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "torch": "2.6.0",
+    "transformers": "4.49.0"
+  },
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.11.11",
+  "registry": {
+    "candidate_digest": "6189630b0c18e7e5291f6b4579ae81597e4a5f98a71daad78ee00b4bd002fd6c",
+    "id": "tracking_lookup",
+    "validation_digest": "1b84c059d0e7ba387315cd96124d6e08f0456d525838606992730512482ff66a",
+    "version": "v2"
+  },
+  "scenario_usd_per_call": 0.0015040000000000001,
+  "scenario_usd_per_hour": 0,
+  "source_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "__main__.py": "c58f60df981a8ef83441017fb64390534112fc8d0e032df7e0c8b64e65f078fc",
+    "benchmark.py": "b3624aaf2789639b766c677cc6097b3fad8915280ae02cffc5101943b43494d6",
+    "data.py": "ac737e4e4d7d9aa1f4e6e37b202919134d96f155535ccb12135021d88163c0d5",
+    "encoders.py": "5882183c1c22e0e3ac2448edd9a05b8e8e0030befa22c3d2afce8321c750fe76",
+    "examples.json": "97beb6c1b70cf5bb9c820e7f11dadefc360f51959e4a4516cf6387b61e9a7237",
+    "retrieval.py": "7a4c9c966f1ae721755969594cfdbfd2e43d3afe674bfa10fb99e06c4075eefe",
+    "serving.py": "ae72dff056f9825d3e269add8a77154f6f45c706ffd699e29c128705caa2cf73"
+  },
+  "startup_and_calibration_ms_excluding_model_load": 935.2717499714345,
+  "thresholds": {
+    "dev_eligible": 18,
+    "dev_false_accepts": 0,
+    "dev_hits": 17,
+    "dev_scored": 26,
+    "min_margin": 0.01,
+    "min_score": 0.82
+  }
+}

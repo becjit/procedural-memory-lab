@@ -1,5 +1,25 @@
 # CPU-ARC procedural memory capstone
 
+## Part 2 · Finding the right procedure
+
+The [retrieval experiment](docs/SEMANTIC.md) reuses the validated Part 1 Opus
+procedure. The original router missed “gimme the tracking # for #W7300001”.
+The new path returned `T-715` locally. [Compare the two decisions](reports/part-2-bge/example.json).
+
+On 100 frozen synthetic requests the BGE path correctly handled 48 of 55
+eligible lookups locally and made zero incorrect procedure executions.
+Normalized keyword rules handled 51 but executed on one near-miss. The mock
+fallback made that same mistaken read after BGE abstained. The experiment
+measures routing and local execution. Live fallback economics remain open.
+
+- [Part 1, trace to procedure](docs/LEARNING.md) is preserved at Git tag `part-1`.
+- [Results](reports/part-2-bge/metrics.csv) · [400 paired traces](reports/part-2-bge/traces.jsonl) · [Run instructions](docs/SEMANTIC.md#reproduce)
+
+```sh
+make test-semantic
+python3.11 -m semantic --model lexical  # dependency-free CI smoke run
+```
+
 ## Milestone 4 · Construct a tracking procedure from a saved trace
 
 The [offline walkthrough](docs/LEARNING.md) uses a real Opus 5.5 fallback

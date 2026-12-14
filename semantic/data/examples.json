@@ -1,0 +1,54 @@
+{
+  "tracking_lookup": [
+    "Parcel tracking number",
+    "My shipment number please",
+    "Give me the tracker ID",
+    "I need a carrier reference to find my parcel",
+    "Which code lets me trace the delivery?",
+    "Find the tracking ID I misplaced",
+    "Give me a tracking number for this order",
+    "Could I get the tracking code of my shipment?",
+    "I need my parcel's tracking ID",
+    "Can you provide a tracking reference?",
+    "My shipping carrier gave me a number to track my package. What was it?",
+    "Find the parcel identifier",
+    "I lost the code for following my delivery",
+    "Send me my shipment tracking number here",
+    "Show the courier tracking identifier",
+    "What is the code for tracking my package?"
+  ],
+  "status": [
+    "Where is my shipment?",
+    "Track my order",
+    "Track order",
+    "Track this order",
+    "Check order status",
+    "Track my package",
+    "Has the package arrived?",
+    "Give me the latest tracking update",
+    "What is the expected delivery date?"
+  ],
+  "other_read": [
+    "Give me the order number",
+    "I need the invoice code",
+    "Find the return tracking ID",
+    "What is the courier's name?",
+    "Please give me the tracking website link",
+    "Is there a tracking number yet?",
+    "My tracking number is invalid",
+    "How do I track a parcel?",
+    "How can I use my tracking code?",
+    "Can you validate this tracking number?",
+    "Is a tracking code ready?",
+    "Is my order eligible for return?"
+  ],
+  "unsupported": [
+    "Modify my shipping address",
+    "Update the tracking reference",
+    "Please stop tracking my order",
+    "Email my tracking code to a friend",
+    "I don't want a tracking ID",
+    "Refund this purchase",
+    "I need help with my order"
+  ]
+}
