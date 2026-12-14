@@ -1,8 +1,9 @@
-# CPU-ARC procedural memory capstone
+# Procedural Memory Lab
 
 Can an agent learn a read-only workflow from a successful tool call and
-recognize when to reuse it safely? This capstone tests one tracking lookup
-against simpler alternatives on synthetic retail requests.
+recognize when to reuse it safely? This CPU-ARC-inspired capstone compares
+a learned tracking lookup with simpler alternatives on synthetic retail
+requests. It measures routing accuracy, unsafe reads, latency and cost.
 
 ## Run the capstone
 
