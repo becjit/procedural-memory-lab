@@ -5,6 +5,9 @@ recognize when to reuse it safely? This CPU-ARC-inspired capstone compares
 a learned tracking lookup with simpler alternatives on synthetic retail
 requests. It measures routing accuracy, unsafe reads, latency and cost.
 
+By Abhijit Mazumder, with contributions from Codex. Licensed under the
+[MIT License](LICENSE).
+
 ## Run the capstone
 
 Use Python 3.11 on macOS or Linux. The default demo uses deterministic
