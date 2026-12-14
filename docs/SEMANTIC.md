@@ -133,6 +133,6 @@ make docker-semantic
 
 Docker reuses the existing learning image, mounts only the semantic package
 and the validated procedure as read-only inputs, and runs the lexical smoke
-test without networking. Docker verification was blocked by the daemon
-socket in the development sandbox. A clean native replay reproduced all
-400 decisions, answers, fallbacks and grades. Timings vary.
+test without networking. On 14 December 2026 `make docker-semantic` built and
+ran from a fresh clone with Docker 27.5.1 on Apple silicon. A clean native BGE
+replay reproduced all 400 decisions, answers, fallbacks and grades. Timings vary.
