@@ -1,0 +1,3 @@
+embedding: {provider: mock}
+llm: {provider: mock}
+builder: {provider: mock}

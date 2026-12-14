@@ -4,14 +4,14 @@ Local run on 13 December 2026 with Python 3.11.11 on Apple silicon.
 
 ## Verified offline
 
-- [131 tests passed](artifacts/pilot-verification/tests.txt). The original 99
+- 131 tests passed. The original 99
   still pass. The 32 new tests cover paired execution, another domain, fixture
   tampering, hidden labels, retry limits, denied reads, failed workers,
   malformed actions, SDK failures, HTTP mocks, credential controls, the native
   bridge contract, results imports and CLI files.
-- The 160 frozen arithmetic cases verified. The [Milestone 1 replay](artifacts/pilot-m1-check/metrics.json)
+- The 160 frozen arithmetic cases verified. The Milestone 1 replay
   matched all 320 earlier Mac and Docker predictions without timings.
-  The [Milestone 2 replay](artifacts/pilot-m2-check/metrics.json) matched all
+  The Milestone 2 replay matched all
   96 prior development traces without timings.
 - Two native runs of the [frozen pilot](pilot/data/retail.json) produced
   matching decisions and metrics on all 30 task/mode pairs. The test stage's
@@ -24,9 +24,7 @@ Local run on 13 December 2026 with Python 3.11.11 on Apple silicon.
 
 ## Offline smoke findings
 
-[JSON](artifacts/pilot-v1/metrics.json) · [CSV](artifacts/pilot-v1/metrics.csv) ·
-[Decision traces](artifacts/pilot-v1/traces.jsonl) · [Configuration](artifacts/pilot-v1/config.json) ·
-[Failure report](artifacts/pilot-v1/failures.json)
+Run `make pilot` to generate local CSV, JSON and trace files under `artifacts/`.
 
 Each mode saw ten tasks with two observed turns each. The LLM and Jev were
 mocked. V3 used the real frozen M2 CPU encoder. Timings include local worker
@@ -51,8 +49,8 @@ establish real model quality, latency, safety, savings or statistical benefit.
 
 `make docker-pilot` built the image, verified the 160 frozen arithmetic
 cases and passed all 131 tests with networking disabled. The
-[Docker run](artifacts/pilot-docker-20261213T083739Z/metrics.json) and
-[paired Mac run](artifacts/pilot-docker-20261213T083739Z-native/metrics.json)
+Docker run and
+paired Mac run
 matched across all 30 task traces and metrics after excluding timings and
 host metadata. Each mode passed all ten synthetic tasks with zero remote calls.
 

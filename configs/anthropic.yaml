@@ -1,0 +1,16 @@
+# Illustrative USD per million tokens. Verify rates before any paid run.
+embedding:
+  provider: huggingface
+  model: BAAI/bge-small-en-v1.5
+  revision: 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a
+  pooling: cls
+llm: &opus
+  provider: anthropic
+  model: claude-opus-5-5
+  max_tokens: 1024
+  input_per_million: 4
+  output_per_million: 20
+builder: *opus
+limit: 2
+max_usd: 1
+max_calls: 17

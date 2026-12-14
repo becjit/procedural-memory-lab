@@ -1,0 +1,5 @@
+# Separate environment for Qwen or Sentence Transformers. Preserve the original BGE pins.
+-r requirements-experiment.txt
+torch==2.6.0
+transformers==4.53.3
+sentence-transformers==5.0.0

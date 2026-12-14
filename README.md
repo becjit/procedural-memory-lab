@@ -1,5 +1,28 @@
 # CPU-ARC procedural memory capstone
 
+Can an agent learn a read-only workflow from a successful tool call and
+recognize when to reuse it safely? This capstone tests one tracking lookup
+against simpler alternatives on synthetic retail requests.
+
+## Run the capstone
+
+Use Python 3.11 on macOS or Linux. The default demo uses deterministic
+mocks and the saved Opus trace. No API key is required.
+
+```sh
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-test.txt -r requirements-experiment.txt
+make demo
+make test-experiment
+```
+
+[Swap the embedding, LLM or procedure builder](docs/MODELS.md) using
+[YAML configurations](configs/). The configurable runner writes fresh
+experiments under `artifacts/`. For the frozen comparison, see the
+[Part 2 reproduction steps](docs/SEMANTIC.md#reproduce).
+Git tags `part-1` and `part-2` identify the historical checkpoints.
+
 ## Part 2 · Finding the right procedure
 
 The [retrieval experiment](docs/SEMANTIC.md) reuses the validated Part 1 Opus
@@ -86,8 +109,7 @@ python3.11 -m cpu_arc --repeats 30
 ```
 
 The last command creates a fresh UTC-named directory under `artifacts/`.
-An explicit `--run-id` must be unused. See [the run instructions](artifacts/local-cpu-v1/README.md)
-for the local configuration. The benchmark writes its effective configuration, a
+An explicit `--run-id` must be unused. The benchmark writes its effective configuration, a
 copy of the dataset manifest, environment and source hashes, raw predictions
 and timing samples, metrics, and counterexamples. To inspect one trace directly, run
 
@@ -97,7 +119,7 @@ python3.11 -c 'from cpu_arc.cache import procedure; print(procedure("Count the d
 
 ## Local results
 
-The [first measured run](artifacts/local-cpu-v1/metrics.json) used CPython 3.11.11
+The first measured run used CPython 3.11.11
 on Apple silicon. Timings below cover all 160 requests including abstentions.
 Each arm ran 30 passes for 4,800 latency samples.
 
@@ -112,9 +134,8 @@ changes. Four phrasing templates account for all 32 missed positives. For
 example, “How many different positive divisors are there for 484396?” falls
 outside the grammar. None of the 40 negatives caused a false hit. B has no
 exact repeats by construction, so its timings measure misses alone. A
-[second run](artifacts/replay-cpu-v1/metrics.json) matched all 320 decisions,
-arguments and outputs. See the [test report](artifacts/local-cpu-v1/pytest.txt)
-and [failure traces](artifacts/local-cpu-v1/failure_analysis.md).
+second run matched all 320 decisions,
+arguments and outputs. Run the commands above to regenerate results locally.
 
 Arm A was skipped. These measurements cannot establish a model speedup,
 a cost advantage or a break-even volume.
@@ -208,7 +229,7 @@ docker run --rm --network none --user "$(id -u):$(id -g)" \
 ```
 
 The Docker Desktop build on Apple silicon verified all 160 frozen cases and
-passed all 42 tests. The [offline Linux ARM64 run](artifacts/docker-cpu-v1/metrics.json)
+passed all 42 tests. The offline Linux ARM64 run
 matched the native Mac run on the dataset manifest, Python source hashes and
 all 320 predictions and routing traces after excluding timing fields.
 

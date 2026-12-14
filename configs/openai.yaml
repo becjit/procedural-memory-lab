@@ -1,0 +1,15 @@
+# Illustrative USD per million tokens. Verify rates before any paid run.
+embedding:
+  provider: openai
+  model: text-embedding-3-small
+  input_per_million: 0.02
+llm:
+  provider: openai
+  model: gpt-4.1-mini-2025-04-14
+  max_tokens: 512
+  input_per_million: 0.40
+  output_per_million: 1.60
+builder: {provider: registered}
+limit: 2
+max_usd: 0.10
+max_calls: 120

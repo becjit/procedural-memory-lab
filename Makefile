@@ -86,3 +86,11 @@ docker-semantic:
 		-v "$$PWD/procedures/generated/tracking_lookup/v2:/app/procedures/generated/tracking_lookup/v2:ro" \
 		-v "$$run:/app/artifacts" --entrypoint python cpu-arc:learning \
 		-m semantic --model lexical --output /app/artifacts/results
+
+.PHONY: demo test-experiment
+demo:
+	$(PYTHON) -m experiment --config configs/mock.yaml
+
+test-experiment:
+	$(PYTHON) -m cpu_arc.dataset
+	$(PYTHON) -m pytest -q tests procedural_memory_m2_handoff/tests pilot_tests canary_tests learning_tests semantic_tests experiment_tests

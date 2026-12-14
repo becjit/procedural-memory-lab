@@ -4,3 +4,7 @@ __pycache__/
 .venv/
 .env*
 artifacts/
+!.env.example
+.DS_Store
+configs/*.local.yaml
+.venv-*/

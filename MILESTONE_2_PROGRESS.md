@@ -21,13 +21,13 @@ would need new independent labels and a separately approved budget.
 | V3 trained CPU encoder | 12/12 | 11/12 | 11/24 | 0.186 / 25.101 |
 | V4 mock, wiring check only | 12/12 | 11/12 | 11/24 | 0.207 / 25.749 |
 
-The [audit report](artifacts/m2-audit-1/metrics.json) gives V3 eligible
+The audit report gives V3 eligible
 coverage of 91.7% (95% Wilson interval 64.6–98.5%) and safe reuse of 45.8%
 (27.9–64.9%). V3 attempted no unsafe executions in 24 requests (0–13.8%).
 The sample is small and shares templates. The intervals are descriptive.
 A false status prerequisite is a valid answer to an eligibility question.
 
-[Audit trace](artifacts/m2-audit-1/traces.jsonl) `audit-04` asks how far
+Audit trace `audit-04` asks how far
 along the order is. V3 selected status. The complete sentence failed the
 deterministic check, so the simulator did nothing. The grammar remains frozen
 for this version. Ineligible requests include a different user's order, stale
@@ -71,7 +71,7 @@ python3.11 tools/verify_m2.py artifacts/m2-dev-1 artifacts/m2-dev-3
 python3.11 procedural_memory_m2_handoff/tools/score_results.py artifacts/m2-audit-1/traces.jsonl
 ```
 
-- [99 tests passed](artifacts/m2-verification/tests.txt), including 42 existing
+- 99 tests passed, including 42 existing
   tests, 51 new tests and six handoff scorer tests. The frozen 160-case
   arithmetic verifier passed. All 320 untimed Milestone 1 traces matched the
   earlier native and Docker artifacts. The original procedure still scored
@@ -81,8 +81,8 @@ python3.11 procedural_memory_m2_handoff/tools/score_results.py artifacts/m2-audi
   across repeats. All 384 traces from those runs and the audit, plus registry
   records, passed the handoff JSON schemas locally using jsonschema 4.23.0.
   The supplied scorer reproduced the core metrics.
-- [Run 1](artifacts/m2-dev-1/environment.json), [run 2](artifacts/m2-dev-2/environment.json)
-  and [run 3](artifacts/m2-dev-3/environment.json) measured 0.495–0.504 ms to
+- Run 1, run 2
+  and run 3 measured 0.495–0.504 ms to
   load the weights, 0.126–0.132 ms to index, 0.031–0.035 ms to warm up and
   5.29–5.98 ms from main entry to ready, excluding interpreter and import time.
   V3 took 282–291 ms wall and 255–262 ms CPU per dev pass, about 90–91% of one
@@ -90,8 +90,8 @@ python3.11 procedural_memory_m2_handoff/tools/score_results.py artifacts/m2-audi
   was about 13.1 MiB. Peaks are process high-water marks across arms.
 - **Docker verification passed.** `make docker-m2` verified the 160 frozen
   arithmetic cases and passed all 99 tests inside the image build. The
-  [Linux ARM64 container](artifacts/m2-docker-20261213T071846Z/metrics.json)
-  matched the [paired Mac run](artifacts/m2-docker-20261213T071846Z-native/metrics.json)
+  Linux ARM64 container
+  matched the paired Mac run
   on 96 offline traces across four variants and 24 development cases.
   Both runs recorded zero remote calls and zero unsafe attempts. V3 served
   12/12 eligible requests on each platform. Its p50/p95 latency was
