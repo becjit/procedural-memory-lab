@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="266" viewBox="0 0 960 266" role="img" aria-labelledby="title description">
+  <title id="title">A simulated tracking lookup before and after semantic retrieval</title>
+  <desc id="description">The original router abstains. BGE finds tracking_lookup, the access checks pass, and the isolated worker returns T-715 with no model fallback.</desc>
+  <rect width="960" height="266" rx="16" fill="#101c30"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#f6f9ff">
+    <text x="30" y="36" font-size="15" font-weight="bold" letter-spacing="2" fill="#9cb4d7">SYNTHETIC ORDER   /   SEPARATE DEMO CASE</text>
+    <text x="30" y="80" font-size="29" font-weight="bold">“gimme the tracking # for #W7300001”</text>
+    <path d="M30 104H930" stroke="#36465d"/>
+    <g font-size="19" font-weight="bold">
+      <text x="30" y="151">Original router</text>
+      <text x="30" y="222">BGE router</text>
+    </g>
+    <g fill="#1d314b">
+      <rect x="202" y="121" width="237" height="48" rx="8"/>
+      <rect x="202" y="192" width="237" height="48" rx="8"/>
+      <rect x="493" y="192" width="194" height="48" rx="8"/>
+    </g>
+    <rect x="493" y="121" width="194" height="48" rx="8" fill="#463628"/>
+    <rect x="741" y="192" width="189" height="48" rx="8" fill="#114541"/>
+    <path d="M450 145h30m-8-7 8 7-8 7M450 216h30m-8-7 8 7-8 7M698 216h30m-8-7 8 7-8 7" stroke="#9cb4d7" stroke-width="2" fill="none"/>
+    <g text-anchor="middle" font-size="19">
+      <text x="320" y="152">Below threshold</text>
+      <text x="590" y="152" fill="#ffcf94" font-weight="bold">Abstain</text>
+      <text x="320" y="222" font-family="monospace">tracking_lookup</text>
+      <text x="590" y="222">Access verified</text>
+      <text x="835" y="222" fill="#80edcc" font-weight="bold">T-715 · Local</text>
+    </g>
+  </g>
+</svg>

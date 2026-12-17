@@ -5,8 +5,13 @@ recognize when to reuse it safely? This CPU-ARC-inspired capstone compares
 a learned tracking lookup with simpler alternatives on synthetic retail
 requests. It measures routing accuracy, unsafe reads, latency and cost.
 
-By Abhijit Mazumder, with contributions from Codex. Licensed under the
-[MIT License](LICENSE).
+By Abhijit Mazumder, with contributions from Codex. [MIT License](LICENSE) ·
+[Contributing](CONTRIBUTING.md) · [Reproduction guide](docs/SEMANTIC.md#reproduce)
+
+[![A simulated request for order W7300001 makes the original router abstain. The BGE router finds the tracking lookup, verifies access and returns T-715 locally.](docs/tracking-demo.svg)](reports/part-2-bge/example.json)
+
+This [demo request](reports/part-2-bge/example.json) motivated the experiment.
+Keyword rules also solved it. We excluded it from the 100 held-out requests.
 
 ## Quickstart
 
@@ -15,6 +20,8 @@ mocks and the saved Opus trace. No API key, model weights or network access
 are needed after installing the pinned dependencies.
 
 ```sh
+git clone https://github.com/becjit/procedural-memory-lab.git
+cd procedural-memory-lab
 python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-test.txt -r requirements-experiment.txt
@@ -22,29 +29,59 @@ make demo              # configurable runner with mock backends
 make test-experiment   # full offline test suite, as run in CI
 ```
 
-Runs write fresh, timestamped directories under `artifacts/` and never modify
-tracked files. [Swap the embedding, LLM or procedure builder](docs/MODELS.md)
-using [YAML configurations](configs/).
+Look in the printed `artifacts/experiment-…/` directory. A complete demo
+produces four strategies in `metrics.csv` and 400 decisions in `traces.jsonl`.
+The demo uses a lexical stand-in. To reproduce the results below, follow
+the [pinned BGE instructions](docs/SEMANTIC.md#reproduce).
 
 ## Headline result · Finding the right procedure
 
-The [retrieval experiment](docs/SEMANTIC.md) reuses the validated Part 1 Opus
-procedure. The original router missed “gimme the tracking # for #W7300001”.
-The new path returned `T-715` locally. [Compare the two decisions](reports/part-2-bge/example.json).
+The [retrieval experiment](docs/SEMANTIC.md) compared four strategies on
+identical synthetic orders. Two strategies illustrate the trade-off.
 
-On 100 frozen synthetic requests the BGE path correctly handled 48 of 55
-eligible lookups locally and made zero incorrect procedure executions.
-Normalized keyword rules handled 51 but executed on one near-miss. The mock
-fallback made that same mistaken read after BGE abstained. The experiment
-measures routing and local execution. Live fallback economics remain open.
+| Strategy | Correct local lookups out of 55 eligible | Incorrect local executions out of 45 ineligible | Requests sent to mock fallback |
+| --- | ---: | ---: | ---: |
+| Normalized keywords | 51 | 1 | 48 |
+| BGE + learned procedure | 48 | 0 | 52 |
+
+<details>
+<summary>What happened when a customer asked how to use a tracking ID?</summary>
+
+In [case 910-075](reports/part-2-bge/traces.jsonl#L297-L300), the customer
+asked for instructions. Keywords triggered a lookup. BGE abstained, but the
+mock fallback still looked up the number. Both paths made an unnecessary
+read. This is why we count local execution errors and end-to-end reads separately.
+
+</details>
 
 [Results](reports/part-2-bge/metrics.csv) · [400 paired traces](reports/part-2-bge/traces.jsonl) ·
 [Reproduce with the pinned BGE model](docs/SEMANTIC.md#reproduce)
 
-CI runs only the dependency-free lexical substitute
-(`python3.11 -m semantic --model lexical`). The BGE numbers above need the
-model dependencies in [requirements-semantic.txt](requirements-semantic.txt)
-and the revision-pinned weights described in the reproduce steps.
+CI runs the mock comparison. The published BGE run used local embeddings
+and a mock fallback. [Cost projections](docs/SEMANTIC.md#timing-and-costs)
+depend on assumed call prices. Live savings remain unverified.
+
+## How reuse works
+
+```mermaid
+flowchart TD
+    subgraph Learning
+        A[Successful saved trace] --> B[Propose and compile a procedure]
+        B --> C[Validate on independent cases]
+        C -->|Pass and register| D[Versioned registry]
+    end
+    subgraph Serving
+        E[New request] --> F[Retrieve and check intent]
+        F -->|Match| G[Validate arguments and access]
+        G -->|Authorized| H[Isolated read and result check]
+        F -->|Abstain| I[Fallback agent]
+        I -->|Tool request| J[Enforce read permissions]
+    end
+    D -.-> F
+```
+
+Learning runs separately from serving. Both paths use simulated tools.
+[Swap models](docs/MODELS.md) or [inspect the evaluation architecture](docs/ARCHITECTURE.md).
 
 ## Experiments
 

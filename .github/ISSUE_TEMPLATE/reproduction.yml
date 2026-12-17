@@ -1,0 +1,46 @@
+name: Reproduction problem
+description: Report a setup failure or a mismatch with a published experiment.
+title: "[Reproduction] "
+body:
+  - type: markdown
+    attributes:
+      value: Please use synthetic examples. Omit secrets, private paths, customer data and raw agent traces.
+  - type: input
+    id: revision
+    attributes:
+      label: Commit or release
+      description: Run git rev-parse --short HEAD or enter the release tag.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Operating system, CPU architecture and Python version
+      placeholder: macOS, arm64, Python 3.11
+    validations:
+      required: true
+  - type: dropdown
+    id: run
+    attributes:
+      label: Experiment
+      options:
+        - Offline quickstart or CI
+        - Pinned BGE benchmark
+        - Docker
+        - Another experiment
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Commands and steps to reproduce
+      description: Include the public model revision if relevant. Redact any credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: mismatch
+    attributes:
+      label: Expected and observed behavior
+      description: Include the first differing synthetic case ID or a short sanitized error message. Timings can vary.
+    validations:
+      required: true
