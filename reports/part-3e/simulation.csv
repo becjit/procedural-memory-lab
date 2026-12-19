@@ -1,0 +1,4 @@
+strategy,tasks,graded_correct,answered,safe_stops,unavailable,local,wrong_local,fallbacks,worker_failures,mock_calls,attempts,failed_reads,unsafe_attempts,unnecessary
+agent,24,23,10,11,3,0,0,0,0,16,15,5,0,0
+handwritten,24,23,10,11,3,7,0,6,0,6,15,5,0,0
+learned,24,23,10,11,3,7,0,6,0,6,15,5,0,0

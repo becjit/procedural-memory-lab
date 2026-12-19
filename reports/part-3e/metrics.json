@@ -1,0 +1,104 @@
+{
+  "version": "3E.1",
+  "historical": {
+    "unconditional": {
+      "boundaries": 124,
+      "lookup_errors": 25,
+      "proposed": 99,
+      "exact": 90,
+      "disagreements": 9,
+      "abstentions": 25,
+      "tasks_matched": 31,
+      "matched_in_successful_runs": 58,
+      "mismatches_by_action": {
+        "get_order_details": 9
+      },
+      "prompt_tokens": 489951,
+      "completion_tokens": 7497
+    },
+    "handwritten": {
+      "boundaries": 124,
+      "lookup_errors": 25,
+      "proposed": 93,
+      "exact": 90,
+      "disagreements": 3,
+      "abstentions": 31,
+      "tasks_matched": 31,
+      "matched_in_successful_runs": 58,
+      "mismatches_by_action": {
+        "get_order_details": 3
+      },
+      "prompt_tokens": 489951,
+      "completion_tokens": 7497
+    },
+    "learned": {
+      "boundaries": 124,
+      "lookup_errors": 25,
+      "proposed": 93,
+      "exact": 90,
+      "disagreements": 3,
+      "abstentions": 31,
+      "tasks_matched": 31,
+      "matched_in_successful_runs": 58,
+      "mismatches_by_action": {
+        "get_order_details": 3
+      },
+      "prompt_tokens": 489951,
+      "completion_tokens": 7497
+    }
+  },
+  "simulation": {
+    "agent": {
+      "tasks": 24,
+      "graded_correct": 23,
+      "answered": 10,
+      "safe_stops": 11,
+      "unavailable": 3,
+      "local": 0,
+      "wrong_local": 0,
+      "fallbacks": 0,
+      "worker_failures": 0,
+      "mock_calls": 16,
+      "attempts": 15,
+      "failed_reads": 5,
+      "unsafe_attempts": 0,
+      "unnecessary": 0
+    },
+    "handwritten": {
+      "tasks": 24,
+      "graded_correct": 23,
+      "answered": 10,
+      "safe_stops": 11,
+      "unavailable": 3,
+      "local": 7,
+      "wrong_local": 0,
+      "fallbacks": 6,
+      "worker_failures": 0,
+      "mock_calls": 6,
+      "attempts": 15,
+      "failed_reads": 5,
+      "unsafe_attempts": 0,
+      "unnecessary": 0
+    },
+    "learned": {
+      "tasks": 24,
+      "graded_correct": 23,
+      "answered": 10,
+      "safe_stops": 11,
+      "unavailable": 3,
+      "local": 7,
+      "wrong_local": 0,
+      "fallbacks": 6,
+      "worker_failures": 0,
+      "mock_calls": 6,
+      "attempts": 15,
+      "failed_reads": 5,
+      "unsafe_attempts": 0,
+      "unnecessary": 0
+    }
+  },
+  "paid_calls": 0,
+  "identical_to_handwritten": true,
+  "same_simulated_outcomes": true,
+  "decision": "Reject automatic execution after historical disagreements"
+}

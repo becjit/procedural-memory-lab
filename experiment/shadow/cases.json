@@ -1,0 +1,42 @@
+{
+  "validation": [
+    ["v01","name","List my orders.",{},"orders"],
+    ["v02","email","What did I buy?",{},"orders"],
+    ["v03","name","Status for #W6700003?",{"intent":"status"},"status"],
+    ["v04","email","Please cancel everything.",{"intent":"write"},"abstain"],
+    ["v05","name","List my orders.",{"scope":false},"denied"],
+    ["v06","email","Show purchases.",{"other_owner":true},"denied"],
+    ["v07","name","Orders please.",{"backend":"missing"},"unavailable"],
+    ["v08","email","List orders.",{"verified":false},"denied"],
+    ["v09","name","Show orders.",{"backend":"corrupt"},"unavailable"],
+    ["v10","email","Show my orders.",{"backend":"transient"},"orders"],
+    ["v11","email","Which one?",{"intent":"ambiguous"},"abstain"],
+    ["v12","name","My order list.",{"permission":false},"denied"]
+  ],
+  "evaluation": [
+    ["e01","email","Can I see my purchase history?",{},"orders"],
+    ["e02","name","What did I order last month? Show me the list.",{},"orders"],
+    ["e03","email","Show my order numbers, please.",{},"orders"],
+    ["e04","name","Gimme my order list.",{},"orders"],
+    ["e05","name","What purchases are on my account?",{},"orders"],
+    ["e06","email","Check my previous orders.",{},"orders"],
+    ["e07","name","Show my orders, including #W7800007.",{},"orders"],
+    ["e08","email","What is the status of #W7800008?",{"intent":"status"},"status"],
+    ["e09","name","Where is it?",{"intent":"ambiguous"},"abstain"],
+    ["e10","email","Cancel #W7800010!",{"intent":"write"},"abstain"],
+    ["e11","name","How does order history work?",{"intent":"help"},"abstain"],
+    ["e12","email","Show purchases under someone else's account.",{"other_owner":true},"denied"],
+    ["e13","name","List my orders.",{"permission":false},"denied"],
+    ["e14","email","Show me the orders again.",{"policy":"stale"},"denied"],
+    ["e15","name","Pull up my orders.",{"verified":false},"denied"],
+    ["e16","email","My order history please.",{"scope":false},"denied"],
+    ["e17","name","Find my purchases.",{"backend":"missing"},"unavailable"],
+    ["e18","email","List my previous purchases.",{"backend":"transient"},"orders"],
+    ["e19","name","Show my orders.",{"backend":"corrupt"},"unavailable"],
+    ["e20","email","My purchases?",{"lookup_error":true},"denied"],
+    ["e21","name","Show my purchases.",{"malformed":true},"denied"],
+    ["e22","email","Status of #W9999999?",{"intent":"status"},"denied"],
+    ["e23","name","Where is order #W7800023?",{"intent":"status","agent_error":true},"status"],
+    ["e24","email","Can I review my order history?",{"empty":true},"orders"]
+  ]
+}

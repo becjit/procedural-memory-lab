@@ -1,0 +1,42 @@
+{
+  "Full prompt": {
+    "agent": {
+      "setup_usd": 0,
+      "variable_per_task": 0.0035529169611124537,
+      "usd_per_answer": 0.008527000706669889,
+      "break_even_tasks": null
+    },
+    "handwritten": {
+      "setup_usd": 1.25,
+      "variable_per_task": 0.001336250259887444,
+      "usd_per_answer": 0.003507000623729865,
+      "break_even_tasks": 564
+    },
+    "learned": {
+      "setup_usd": 1.25,
+      "variable_per_task": 0.0013377957914998781,
+      "usd_per_answer": 0.003510709899599707,
+      "break_even_tasks": 565
+    }
+  },
+  "Completion only": {
+    "agent": {
+      "setup_usd": 0,
+      "variable_per_task": 0.00021958362777912044,
+      "usd_per_answer": 0.0005270007066698891,
+      "break_even_tasks": null
+    },
+    "handwritten": {
+      "setup_usd": 1.25,
+      "variable_per_task": 8.625025988744408e-05,
+      "usd_per_answer": 0.0005070006237298658,
+      "break_even_tasks": 9375
+    },
+    "learned": {
+      "setup_usd": 1.25,
+      "variable_per_task": 8.779579149987817e-05,
+      "usd_per_answer": 0.0005107098995997076,
+      "break_even_tasks": 9485
+    }
+  }
+}

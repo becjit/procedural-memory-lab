@@ -1,0 +1,11 @@
+current,next,discovery_opportunities,discovery_next_name,discovery_distinct_tasks,discovery_proposed,discovery_exact,discovery_mismatches,discovery_exact_tasks,discovery_exact_with_result_and_reward,held_opportunities,held_next_name,held_distinct_tasks,held_proposed,held_exact,held_mismatches,held_exact_tasks,held_exact_with_result_and_reward,example,counterexample
+get_user_details,get_order_details,234,198,74,9,8,1,3,7,98,89,33,18,16,2,6,13,"trial 1, task 18, assistant 5","trial 1, task 112, assistant 5"
+get_order_details,get_order_details,692,429,63,0,0,0,0,0,225,109,22,0,0,0,0,0,"trial 1, task 18, assistant 6","trial 1, task 18, assistant 7"
+find_user_id_by_name_zip,get_user_details,183,163,56,183,163,20,56,114,85,79,27,85,79,6,27,57,"trial 1, task 18, assistant 4","trial 1, task 44, assistant 4"
+get_order_details,get_product_details,692,118,49,176,16,160,7,12,225,39,14,66,6,60,2,5,"trial 1, task 18, assistant 7","trial 1, task 18, assistant 6"
+find_user_id_by_email,get_user_details,56,52,19,56,52,4,19,37,13,13,5,13,13,0,5,9,"trial 1, task 90, assistant 3","trial 1, task 80, assistant 3"
+get_product_details,get_product_details,234,66,15,0,0,0,0,0,110,44,9,0,0,0,0,0,"trial 1, task 111, assistant 9","trial 1, task 18, assistant 8"
+get_product_details,get_order_details,234,14,9,0,0,0,0,0,110,4,4,0,0,0,0,0,"trial 1, task 42, assistant 16","trial 1, task 18, assistant 8"
+get_product_details,get_user_details,234,14,8,0,0,0,0,0,110,0,0,0,0,0,0,0,"trial 1, task 44, assistant 6","trial 1, task 18, assistant 8"
+find_user_id_by_name_zip,get_order_details,183,18,7,0,0,0,0,0,85,6,2,0,0,0,0,0,"trial 1, task 44, assistant 4","trial 1, task 18, assistant 4"
+get_user_details,list_all_product_types,234,5,3,0,0,0,0,0,98,3,2,0,0,0,0,0,"trial 1, task 2, assistant 5","trial 1, task 18, assistant 5"

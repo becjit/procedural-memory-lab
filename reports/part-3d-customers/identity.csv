@@ -1,0 +1,5 @@
+group,tasks,customers,errors,starts,proposed,exact,mismatches,instead_order,customers_proposed,customers_with_mismatch,customer_mean_agreement,exact_in_successful_runs
+original,34,26,21,98,98,92,6,6,26,2,0.9384615384615385,66
+original_familiar,25,17,15,73,73,67,6,6,17,2,0.9058823529411765,48
+original_unseen,9,9,6,25,25,25,0,0,9,0,1.0,18
+strict,34,14,25,99,99,90,9,9,14,2,0.951948051948052,58

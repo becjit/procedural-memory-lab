@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Does account lookup generalize to unseen customers? · Procedural Memory Lab</title>
+<style>:root{--ink:#182d42;--muted:#52657a;--line:#d8e1e7;--teal:#08665a}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f8;color:var(--ink);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1100px,93%);margin:auto;padding:24px 0 48px}
+header,.headline,dl div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:0 0 16px;border-bottom:1px solid var(--line);color:var(--teal)}
+header b{letter-spacing:-.02em;font-size:17px}
+header span,small,footer,p{color:var(--muted)}
+h1{font-size:clamp(29px,5vw,44px);letter-spacing:-.045em;line-height:1.15;margin:30px 0 22px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:1px;background:#39495b;border-radius:12px;overflow:hidden}
+.metrics div{background:var(--ink);color:#dfebf4;padding:20px;min-width:0;font-size:14px}
+strong{font-size:clamp(20px,2.1vw,25px);display:block;margin:6px 0;line-height:1.3;color:white;overflow-wrap:anywhere}
+small{color:#bfd1df;font-size:13px}
+aside{background:#def3ee;border-left:4px solid var(--teal);border-radius:4px;padding:16px 20px;margin:18px 0 32px}
+aside b{overflow-wrap:anywhere;color:#07584e;font-size:16px}
+p{margin:6px 0 0}
+h2,summary{font-size:22px;letter-spacing:-.025em;font-weight:650}
+article{background:white;padding:20px 24px;margin:14px 0;border:1px solid var(--line);border-radius:12px;break-inside:avoid}
+h3{min-width:0;font:600 17px/1.5 ui-monospace,monospace;margin:0;overflow-wrap:anywhere}
+.headline span{font-size:13px;background:#fff1d2;color:#805209;padding:4px 12px;border-radius:18px;font-weight:600;flex-shrink:0}
+.headline .review{background:#def3ee;color:var(--teal)}
+.headline .exclude{background:#fbe5e4;color:#8a3231}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px;text-align:right}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);min-width:85px}
+th:first-child{text-align:left;width:31%;min-width:145px}
+th:last-child,td:last-child{width:30%;min-width:190px}
+thead{background:#f3f6f8;color:var(--muted);font-size:13px}
+tbody tr:first-child{font-weight:650}
+tbody tr:not(:first-child) th{font-weight:400;color:var(--muted)}
+tbody tr:last-child>*{border-bottom:0}
+summary{cursor:pointer}
+details{margin-top:30px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:0 32px}
+dl div{border-bottom:1px solid var(--line);padding:9px 0;font-size:14px}
+dd{margin:0;font-weight:600}
+footer{font-size:14px;margin-top:24px}
+@media(max-width:800px){.metrics,dl{grid-template-columns:repeat(2,1fr)}article,.metrics div{padding:14px}.headline{flex-wrap:wrap}.metrics div:nth-child(3):last-child{grid-column:1/-1}}
+@media(max-width:520px){dl{grid-template-columns:1fr}.metrics div{font-size:12px}header b{font-size:15px}}
+@media print{body,article{background:white}main{width:100%;padding:0}.metrics div,.metrics{background:white;color:var(--ink)}strong,small{color:var(--ink)}th,td,th:first-child,th:last-child,td:last-child{min-width:0;padding:5px}table,thead{font-size:11px}}
+</style></head><body><main>
+<header><b>Procedural Memory Lab</b><span>Part 3D · Follow-up</span></header>
+<h1>Does account lookup generalize to unseen customers?</h1><div class="metrics">
+<div>Held-out customers<strong>14</strong><small>Regrouped evaluation</small></div>
+<div>Shared customer IDs<strong>0</strong><small>Across partitions</small></div>
+<div>Shared order references<strong>0</strong><small>Across partitions</small></div>
+</div>
+<p>The middle rows divide the original test set. The last row regroups the same corpus by customer and order. The evaluations overlap and cannot be added together.</p>
+<h2>Identity lookup → account details</h2><article><div class="scroll"><table><thead><tr><th>Evaluation</th><th>Tasks</th><th>Customers</th><th>Exact / proposed</th><th>Per proposal</th><th>Mean per customer</th></tr></thead><tbody><tr><th scope="row">Original · all</th><td>34</td><td>26</td><td>92 / 98</td><td>93.9%</td><td>93.8%</td></tr><tr><th scope="row">Original · familiar customers</th><td>25</td><td>17</td><td>67 / 73</td><td>91.8%</td><td>90.6%</td></tr><tr><th scope="row">Original · unseen customers</th><td>9</td><td>9</td><td>25 / 25</td><td>100.0%</td><td>100.0%</td></tr><tr><th scope="row">Regrouped · unseen customers</th><td>34</td><td>14</td><td>90 / 99</td><td>90.9%</td><td>95.2%</td></tr></tbody></table></div></article>
+<p>The same handwritten rule copies the resolved ID into an account details call. The mean weights each customer with a proposal equally. Lookup errors and abstentions are excluded from agreement.</p>
+<aside><b>What happened when account lookup did not match?</b><p>In the regrouped evaluation 9 proposals differed from the recorded action across 2 customers. The agent went directly to an order in 9 cases. There were also 25 failed identity lookups outside the proposal denominator.</p></aside>
+<h2>Next assistant action across all tools</h2><article><div class="scroll"><table><thead><tr><th>Evaluation</th><th>Scored</th><th>Overall frequency</th><th>Last tool</th><th>Extra context</th></tr></thead><tbody><tr><th scope="row">Original · all</th><td>718</td><td>29.4%</td><td>66.9%</td><td>68.2%</td></tr><tr><th scope="row">Original · familiar customers</th><td>542</td><td>30.6%</td><td>65.9%</td><td>67.7%</td></tr><tr><th scope="row">Original · unseen customers</th><td>176</td><td>25.6%</td><td>69.9%</td><td>69.9%</td></tr><tr><th scope="row">Regrouped · unseen customers</th><td>847</td><td>37.0%</td><td>66.7%</td><td>68.2%</td></tr></tbody></table></div></article>
+<p>Rules are fit on the corresponding discovery partition. These percentages score action names only. A reply or batch is also an action.</p>
+<footer>Retrospective check of recorded behavior. No independent replay, authorization check or savings estimate. See study.json and split.json.</footer></main></body></html>

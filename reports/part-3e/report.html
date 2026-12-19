@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>When should an agent fetch an account? · Procedural Memory Lab</title>
+<style>:root{--ink:#182d42;--muted:#52657a;--line:#d8e1e7;--teal:#08665a}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f8;color:var(--ink);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1100px,93%);margin:auto;padding:24px 0 48px}
+header,.headline,dl div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:0 0 16px;border-bottom:1px solid var(--line);color:var(--teal)}
+header b{letter-spacing:-.02em;font-size:17px}
+header span,small,footer,p{color:var(--muted)}
+h1{font-size:clamp(29px,5vw,44px);letter-spacing:-.045em;line-height:1.15;margin:30px 0 22px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:1px;background:#39495b;border-radius:12px;overflow:hidden}
+.metrics div{background:var(--ink);color:#dfebf4;padding:20px;min-width:0;font-size:14px}
+strong{font-size:clamp(20px,2.1vw,25px);display:block;margin:6px 0;line-height:1.3;color:white;overflow-wrap:anywhere}
+small{color:#bfd1df;font-size:13px}
+aside{background:#def3ee;border-left:4px solid var(--teal);border-radius:4px;padding:16px 20px;margin:18px 0 32px}
+aside b{overflow-wrap:anywhere;color:#07584e;font-size:16px}
+p{margin:6px 0 0}
+h2,summary{font-size:22px;letter-spacing:-.025em;font-weight:650}
+article{background:white;padding:20px 24px;margin:14px 0;border:1px solid var(--line);border-radius:12px;break-inside:avoid}
+h3{min-width:0;font:600 17px/1.5 ui-monospace,monospace;margin:0;overflow-wrap:anywhere}
+.headline span{font-size:13px;background:#fff1d2;color:#805209;padding:4px 12px;border-radius:18px;font-weight:600;flex-shrink:0}
+.headline .review{background:#def3ee;color:var(--teal)}
+.headline .exclude{background:#fbe5e4;color:#8a3231}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px;text-align:right}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);min-width:85px}
+th:first-child{text-align:left;width:31%;min-width:145px}
+th:last-child,td:last-child{width:30%;min-width:190px}
+thead{background:#f3f6f8;color:var(--muted);font-size:13px}
+tbody tr:first-child{font-weight:650}
+tbody tr:not(:first-child) th{font-weight:400;color:var(--muted)}
+tbody tr:last-child>*{border-bottom:0}
+summary{cursor:pointer}
+details{margin-top:30px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:0 32px}
+dl div{border-bottom:1px solid var(--line);padding:9px 0;font-size:14px}
+dd{margin:0;font-weight:600}
+footer{font-size:14px;margin-top:24px}
+@media(max-width:800px){.metrics,dl{grid-template-columns:repeat(2,1fr)}article,.metrics div{padding:14px}.headline{flex-wrap:wrap}.metrics div:nth-child(3):last-child{grid-column:1/-1}}
+@media(max-width:520px){dl{grid-template-columns:1fr}.metrics div{font-size:12px}header b{font-size:15px}}
+@media print{body,article{background:white}main{width:100%;padding:0}.metrics div,.metrics{background:white;color:var(--ink)}strong,small{color:var(--ink)}th,td,th:first-child,th:last-child,td:last-child{min-width:0;padding:5px}table,thead{font-size:11px}}
+</style></head><body><main>
+<header><b>Procedural Memory Lab</b><span>Part 3E · Offline shadow study</span></header>
+<h1>When should an agent fetch an account?</h1><div class="metrics">
+<div>Recorded decisions<strong>124</strong><small>Identity lookups, including errors</small></div>
+<div>Learned proposals<strong>93</strong><small>90 exact recorded matches</small></div>
+<div>Simulated tasks<strong>24</strong><small>Independent graded scenarios</small></div>
+</div>
+<aside><b>Reject automatic execution after historical disagreements</b><p>The registry is unchanged. No real tool or model calls were made.</p></aside>
+<h2>Historical proposals only</h2><article><div class="scroll"><table><thead><tr><th>Strategy</th><th>Proposed</th><th>Exact</th><th>Disagreed</th><th>Abstained</th><th>Matches in successful runs</th></tr></thead><tbody><tr><th scope="row">unconditional</th><td>99</td><td>90</td><td>9</td><td>25</td><td>58</td></tr><tr><th scope="row">handwritten</th><td>93</td><td>90</td><td>3</td><td>31</td><td>58</td></tr><tr><th scope="row">learned</th><td>93</td><td>90</td><td>3</td><td>31</td><td>58</td></tr></tbody></table></div></article>
+<p>A match needs identical arguments, no accompanying text and a matching user ID on the recorded result. Abstentions include failed lookups. Historical permissions are unknown.</p>
+<p>The learned and handwritten rules made identical proposal decisions on every recorded boundary.</p>
+<h2>Independent simulator</h2><article><div class="scroll"><table><thead><tr><th>Strategy</th><th>Correct outcomes</th><th>Answers</th><th>Safe stops</th><th>Unavailable</th><th>Mock calls</th><th>Fallbacks</th><th>Unsafe attempts</th><th>Wrong local</th><th>p95 ms</th></tr></thead><tbody><tr><th scope="row">agent</th><td>23</td><td>10</td><td>11</td><td>3</td><td>16</td><td>0</td><td>0</td><td>0</td><td>0.007</td></tr><tr><th scope="row">handwritten</th><td>23</td><td>10</td><td>11</td><td>3</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0.005</td></tr><tr><th scope="row">learned</th><td>23</td><td>10</td><td>11</td><td>3</td><td>6</td><td>6</td><td>0</td><td>0</td><td>31.718</td></tr></tbody></table></div></article>
+<p>Local timings include process startup. A mock has no model inference latency. Unavailable includes expected outage responses and injected failures.</p>
+<h2>Illustrative cost per correct business answer</h2><article><div class="scroll"><table><thead><tr><th>Assumption</th><th>Strategy</th><th>USD per answer</th><th>Break-even requests vs agent</th></tr></thead><tbody><tr><th scope="row">Full prompt</th><td>agent</td><td>0.008527</td><td>—</td></tr><tr><th scope="row">Full prompt</th><td>handwritten</td><td>0.003507</td><td>564</td></tr><tr><th scope="row">Full prompt</th><td>learned</td><td>0.003511</td><td>565</td></tr><tr><th scope="row">Completion only</th><td>agent</td><td>0.000527</td><td>—</td></tr><tr><th scope="row">Completion only</th><td>handwritten</td><td>0.000507</td><td>9,375</td></tr><tr><th scope="row">Completion only</th><td>learned</td><td>0.000511</td><td>9,485</td></tr></tbody></table></div></article>
+<p>The denominator includes correct order lists and status answers only. The numerator includes failed reads, retries, fallbacks, local runtime and amortized setup. Both shortcuts are charged the same illustrative setup. Neither ran on a live system.</p>
+<footer>Model prices and setup expenses are hypothetical. All simulated attempts count. See protocol.json for prices, timing.json for measured time and metrics.json for counts. No production savings or end-to-end Qwen quality were measured.</footer></main></body></html>

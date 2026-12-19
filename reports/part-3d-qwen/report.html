@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Does the next read follow from the last? · Procedural Memory Lab</title>
+<style>:root{--ink:#182d42;--muted:#52657a;--line:#d8e1e7;--teal:#08665a}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f8;color:var(--ink);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1100px,93%);margin:auto;padding:24px 0 48px}
+header,.headline,dl div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:0 0 16px;border-bottom:1px solid var(--line);color:var(--teal)}
+header b{letter-spacing:-.02em;font-size:17px}
+header span,small,footer,p{color:var(--muted)}
+h1{font-size:clamp(29px,5vw,44px);letter-spacing:-.045em;line-height:1.15;margin:30px 0 22px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:1px;background:#39495b;border-radius:12px;overflow:hidden}
+.metrics div{background:var(--ink);color:#dfebf4;padding:20px;min-width:0;font-size:14px}
+strong{font-size:clamp(20px,2.1vw,25px);display:block;margin:6px 0;line-height:1.3;color:white;overflow-wrap:anywhere}
+small{color:#bfd1df;font-size:13px}
+aside{background:#def3ee;border-left:4px solid var(--teal);border-radius:4px;padding:16px 20px;margin:18px 0 32px}
+aside b{overflow-wrap:anywhere;color:#07584e;font-size:16px}
+p{margin:6px 0 0}
+h2,summary{font-size:22px;letter-spacing:-.025em;font-weight:650}
+article{background:white;padding:20px 24px;margin:14px 0;border:1px solid var(--line);border-radius:12px;break-inside:avoid}
+h3{min-width:0;font:600 17px/1.5 ui-monospace,monospace;margin:0;overflow-wrap:anywhere}
+.headline span{font-size:13px;background:#fff1d2;color:#805209;padding:4px 12px;border-radius:18px;font-weight:600;flex-shrink:0}
+.headline .review{background:#def3ee;color:var(--teal)}
+.headline .exclude{background:#fbe5e4;color:#8a3231}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px;text-align:right}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);min-width:85px}
+th:first-child{text-align:left;width:31%;min-width:145px}
+th:last-child,td:last-child{width:30%;min-width:190px}
+thead{background:#f3f6f8;color:var(--muted);font-size:13px}
+tbody tr:first-child{font-weight:650}
+tbody tr:not(:first-child) th{font-weight:400;color:var(--muted)}
+tbody tr:last-child>*{border-bottom:0}
+summary{cursor:pointer}
+details{margin-top:30px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:0 32px}
+dl div{border-bottom:1px solid var(--line);padding:9px 0;font-size:14px}
+dd{margin:0;font-weight:600}
+footer{font-size:14px;margin-top:24px}
+@media(max-width:800px){.metrics,dl{grid-template-columns:repeat(2,1fr)}article,.metrics div{padding:14px}.headline{flex-wrap:wrap}.metrics div:nth-child(3):last-child{grid-column:1/-1}}
+@media(max-width:520px){dl{grid-template-columns:1fr}.metrics div{font-size:12px}header b{font-size:15px}}
+@media print{body,article{background:white}main{width:100%;padding:0}.metrics div,.metrics{background:white;color:var(--ink)}strong,small{color:var(--ink)}th,td,th:first-child,th:last-child,td:last-child{min-width:0;padding:5px}table,thead{font-size:11px}}
+</style></head><body><main>
+<header><b>Procedural Memory Lab</b><span>Part 3D · Local import · Qwen retail format</span></header>
+<h1>Does the next read follow from the last?</h1><div class="metrics">
+<div>Discovery<strong>80 tasks</strong><small>Three trials per task</small></div>
+<div>Held out<strong>34 tasks</strong><small>34 tasks with scored transitions</small></div>
+<div>Scored transitions<strong>718</strong><small>Includes failed trajectories and replies</small></div>
+</div>
+<p>Source identity depends on the supplied files. See split.json for hashes. Historical behavior can be incorrect. No tools ran and savings are unknown.</p>
+<h2>Predicting the next assistant action</h2><article><div class="scroll"><table><thead><tr><th>Discovery rule</th><th>Correct</th><th>Per transition</th><th>Mean across tasks</th></tr></thead><tbody><tr><th scope="row">Overall frequency</th><td>211</td><td>29.4%</td><td>29.2%</td></tr><tr><th scope="row">Last tool</th><td>480</td><td>66.9%</td><td>67.2%</td></tr><tr><th scope="row">Previous tool, last tool, result status and ID availability</th><td>490</td><td>68.2%</td><td>68.1%</td></tr></tbody></table></div></article>
+<p>Each rule sees the same held-out boundaries. A reply without a tool and a batch of tools are distinct actions. Correct predictions need only match the action label in this table.</p>
+<h2>Read pairs ranked by distinct discovery tasks</h2><article><div class="scroll"><table><thead><tr><th>Observed pair</th><th>Discovery tasks</th><th>Held-out next name / starts</th><th>Exact arguments / proposed</th><th>Wrong proposals</th><th>Exact in distinct tasks</th></tr></thead><tbody><tr><th scope="row">get_user_details → get_order_details</th><td>74</td><td>89 / 98</td><td>16 / 18</td><td>2</td><td>6</td></tr><tr><th scope="row">get_order_details → get_order_details</th><td>63</td><td>109 / 225</td><td>No proposal</td><td>0</td><td>0</td></tr><tr><th scope="row">find_user_id_by_name_zip → get_user_details</th><td>56</td><td>79 / 85</td><td>79 / 85</td><td>6</td><td>27</td></tr><tr><th scope="row">get_order_details → get_product_details</th><td>49</td><td>39 / 225</td><td>6 / 66</td><td>60</td><td>2</td></tr><tr><th scope="row">find_user_id_by_email → get_user_details</th><td>19</td><td>13 / 13</td><td>13 / 13</td><td>0</td><td>5</td></tr><tr><th scope="row">get_product_details → get_product_details</th><td>15</td><td>44 / 110</td><td>No proposal</td><td>0</td><td>0</td></tr><tr><th scope="row">get_product_details → get_order_details</th><td>9</td><td>4 / 110</td><td>No proposal</td><td>0</td><td>0</td></tr><tr><th scope="row">get_product_details → get_user_details</th><td>8</td><td>0 / 110</td><td>No proposal</td><td>0</td><td>0</td></tr><tr><th scope="row">find_user_id_by_name_zip → get_order_details</th><td>7</td><td>6 / 85</td><td>No proposal</td><td>0</td><td>0</td></tr><tr><th scope="row">get_user_details → list_all_product_types</th><td>3</td><td>3 / 98</td><td>No proposal</td><td>0</td><td>0</td></tr></tbody></table></div></article>
+<p>A proposal uses only one unambiguous identifier from the current result. Wrong proposals include cases where the agent replied or chose another action. Rows overlap. No permission, policy or business correctness is inferred.</p>
+<h2>Closer look at identity lookup → account details</h2><aside><b>92 of 98 proposals matched the tool and arguments.</b><p>These occurred across 32 tasks. 66 matches were in successful runs. The comparison excludes 21 lookup errors. Even an exact match can be unnecessary or unauthorized.</p></aside>
+<p>Across 92 metered matching responses the export records 500,087 prompt tokens and 7,731 completion tokens. These include prior context. Avoidable costs require a separate experiment.</p>
+<h2>Overlap across tasks in the two partitions</h2><article><div class="scroll"><table><thead><tr><th>Distinct IDs in detail calls</th><th>Discovery</th><th>Held out</th><th>In both</th></tr></thead><tbody><tr><th scope="row">user_id</th><td>44</td><td>25</td><td>16</td></tr><tr><th scope="row">order_id</th><td>134</td><td>63</td><td>44</td></tr></tbody></table></div></article>
+<h2>Inspect discovery examples in the local files</h2><article><div class="scroll"><table><thead><tr><th>Pair</th><th>First occurrence</th><th>Same start, different next action</th></tr></thead><tbody><tr><th scope="row">get_user_details → get_order_details</th><td>trial 1, task 18, assistant 5</td><td>trial 1, task 112, assistant 5</td></tr><tr><th scope="row">get_order_details → get_order_details</th><td>trial 1, task 18, assistant 6</td><td>trial 1, task 18, assistant 7</td></tr><tr><th scope="row">find_user_id_by_name_zip → get_user_details</th><td>trial 1, task 18, assistant 4</td><td>trial 1, task 44, assistant 4</td></tr><tr><th scope="row">get_order_details → get_product_details</th><td>trial 1, task 18, assistant 7</td><td>trial 1, task 18, assistant 6</td></tr><tr><th scope="row">find_user_id_by_email → get_user_details</th><td>trial 1, task 90, assistant 3</td><td>trial 1, task 80, assistant 3</td></tr><tr><th scope="row">get_product_details → get_product_details</th><td>trial 1, task 111, assistant 9</td><td>trial 1, task 18, assistant 8</td></tr><tr><th scope="row">get_product_details → get_order_details</th><td>trial 1, task 42, assistant 16</td><td>trial 1, task 18, assistant 8</td></tr><tr><th scope="row">get_product_details → get_user_details</th><td>trial 1, task 44, assistant 6</td><td>trial 1, task 18, assistant 8</td></tr><tr><th scope="row">find_user_id_by_name_zip → get_order_details</th><td>trial 1, task 44, assistant 4</td><td>trial 1, task 18, assistant 4</td></tr><tr><th scope="row">get_user_details → list_all_product_types</th><td>trial 1, task 2, assistant 5</td><td>trial 1, task 18, assistant 5</td></tr></tbody></table></div></article>
+<footer>Assistant positions are one-based within a trial and task. See pairs.csv and study.json. Independent replay is pending.</footer></main></body></html>

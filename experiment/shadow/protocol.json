@@ -1,0 +1,17 @@
+{
+  "version": "3E.1",
+  "minimum_discovery_tasks": 5,
+  "minimum_discovery_agreement": 0.98,
+  "features": ["order_reference", "email_lookup", "repeat_lookup", "multiple_user_turns"],
+  "economics": {
+    "usd_per_million_prompt": 1,
+    "usd_per_million_completion": 4,
+    "usd_per_second": 0.0001,
+    "usd_per_read_attempt": 0.00001,
+    "build_usd": 1.0,
+    "validate_usd": 0.25,
+    "future_tasks": 10000,
+    "mock_prompt_tokens": 5000,
+    "mock_completion_tokens": 80
+  }
+}

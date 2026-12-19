@@ -13,6 +13,73 @@ By Abhijit Mazumder, with contributions from Codex. [MIT License](LICENSE) ·
 This [demo request](reports/part-2-bge/example.json) motivated the experiment.
 Keyword rules also solved it. We excluded it from the 100 held-out requests.
 
+## Part 3A · Profile an existing agent
+
+Which tool sequences recur, what did those requests cost, and what evidence
+would you need to test reuse? From a clone with Python 3.11, run
+
+```sh
+./pm-lab demo --examples
+```
+
+The [local profiler](docs/PROFILER.md) reads JSON, JSONL, OTLP JSON and saved
+Opus canary traces. Try `./pm-lab analyze ./traces/ --metadata-only` on an
+approved export. These commands require no dependencies beyond Python, API keys,
+agent instrumentation or model downloads. Open the printed `report.html` path
+locally to see the model calls, costs and missing evidence for each workflow.
+The demo uses synthetic prices. Omit `--examples` to hide request wording.
+Establishing safe substitution and savings requires a separate evaluation.
+
+Try `./pm-lab analyze examples/gemini-cli/streams` on [seven captured Gemini
+CLI runs](examples/gemini-cli/README.md). The unmodified CLI executed local
+tools with scripted model responses. The profiler found two recurring
+workflows and insufficient evidence to estimate savings.
+
+For a [Claude Code metadata inventory](docs/PROFILER.md#claude-code-metadata-inventory),
+run `./pm-lab claude-inventory ./approved-projects/`. It groups tool sequences
+across sessions and reports recorded token usage without exporting prompts or commands.
+
+## Part 3B · Check whether repeated operations serve similar requests
+
+Run `./pm-lab discover-retail` for a dependency-free example. Tracking and
+status requests use the same tool. The [discovery guide](docs/PROFILER.md#part-3b--workflow-discovery)
+shows how to freeze a separate sample of Claude Code sessions, compare
+wording with cached local BGE embeddings and rank groups by associated cost.
+This step never runs historical commands or changes the procedure registry.
+
+## Part 3C · Find recurring steps inside larger tasks
+
+Use the [sub-workflow guide](docs/PROFILER.md#part-3c--sub-workflow-discovery)
+to analyze the same frozen discovery sessions. The report separates tool
+calls from model responses, measures recorded result sizes and compares
+next-action prediction with a simple frequency baseline. The experiment
+uses local models and aggregate outputs.
+
+## Part 3D · Test whether repeated retail calls are predictable
+
+Run `sh tools/retail_study.sh` to fetch three public Qwen retail trial files
+(about 24 MB) and open the printed report path. The [study protocol](docs/PROFILER.md#part-3d--retail-next-actions)
+reserves 34 of 114 tasks for evaluation. It compares simple frequency rules,
+checks exact tool arguments and lists counterexamples. In the
+[342 recorded executions](reports/part-3d-qwen/README.md), a rule that passed a
+resolved user ID to account retrieval matched 92 of 98 held-out proposals.
+The product lookup rule matched 6 of 66. These are behavioral matches.
+Safe reuse and savings remain unverified. No inference or business tools run.
+
+In the [customer-independent follow-up](reports/part-3d-customers/README.md),
+the account rule matched 90 of 99 proposals across 14 held-out customers.
+No customer IDs or order references crossed the new split. Run
+`./pm-lab customers-retail artifacts/qwen-retail` with the same files.
+
+## Part 3E · Shadow evaluation of a learned account lookup
+
+[The offline study](docs/SHADOW.md) learned when to propose an account read.
+It matched 90 of 93 proposals, exactly tying a handwritten rule. Both
+reduced mock calls from 16 to 6 in an independent simulator with identical
+outcomes. Three historical disagreements blocked automatic execution.
+Savings remain hypothetical. [Inspect the report](reports/part-3e/report.html)
+or run `./pm-lab shadow-retail artifacts/qwen-retail` with the Part 3D files.
+
 ## Quickstart
 
 Use Python 3.11 on macOS or Linux. The default demo uses deterministic
@@ -137,6 +204,7 @@ and no live Jev result is reported.
 
 | Path | Contents |
 | --- | --- |
+| `pm-lab`, `experiment/profile/` | Local workload discovery and evidence checks |
 | `experiment/`, `configs/` | Configurable runner and model adapters |
 | `semantic/`, `reports/part-2-bge/` | Part 2 retrieval and its frozen report |
 | `learning/`, `procedures/generated/` | Part 1 construction pipeline and validated procedures |

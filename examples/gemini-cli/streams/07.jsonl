@@ -1,0 +1,4 @@
+{"type":"init","timestamp":"2026-12-19T04:22:15.054Z","session_id":"c0f41db3-f2d0-4479-822b-f90a22f482e0","model":"gemini-2.5-flash"}
+{"type":"message","timestamp":"2026-12-19T04:22:15.055Z","role":"user","content":"What day comes after Monday?"}
+{"type":"message","timestamp":"2026-12-19T04:22:15.063Z","role":"assistant","content":"Tuesday.","delta":true}
+{"type":"result","timestamp":"2026-12-19T04:22:15.064Z","status":"success","stats":{"total_tokens":203,"input_tokens":200,"output_tokens":3,"cached":0,"input":200,"duration_ms":10,"tool_calls":0,"models":{"gemini-2.5-flash":{"total_tokens":203,"input_tokens":200,"output_tokens":3,"cached":0,"input":200}}}}
