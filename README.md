@@ -1,34 +1,42 @@
 # Procedural Memory Lab
 
-Can an agent learn a read-only workflow from a successful tool call and
-recognize when to reuse it safely? This CPU-ARC-inspired capstone compares
-a learned tracking lookup with simpler alternatives on synthetic retail
-requests. It measures routing accuracy, unsafe reads, latency and cost.
+**When can code safely take over a repeated agent decision and lower the
+cost per successful task?** Procedural Memory Lab finds repeated steps in saved
+agent traces and tests whether a learned procedure beats a handwritten rule.
+
+We studied [342 simulated retail runs](reports/part-3d-qwen/README.md).
+After identifying a customer, should the agent fetch their account details?
+For 14 previously unseen customers, **the learned and handwritten rules tied**.
+Both abstained 31 times. On 90 of 93 proposed lookups, both matched the
+agent’s next tool call and arguments.
+
+**Why we rejected automatic execution.** All three disagreements came from
+one task repeated across three trials. The customer gave an order number
+without the expected `W` prefix. Both rules would have fetched the account.
+The agent opened the order directly. Under our [evaluation protocol](docs/SHADOW.md),
+even one disagreement blocks automatic execution pending review. We haven’t
+established whether replacing this step preserves task success or saves money.
 
 By Abhijit Mazumder, with contributions from Codex. [MIT License](LICENSE) ·
-[Contributing](CONTRIBUTING.md) · [Reproduction guide](docs/SEMANTIC.md#reproduce)
-
-[![A simulated request for order W7300001 makes the original router abstain. The BGE router finds the tracking lookup, verifies access and returns T-715 locally.](docs/tracking-demo.svg)](reports/part-2-bge/example.json)
-
-This [demo request](reports/part-2-bge/example.json) motivated the experiment.
-Keyword rules also solved it. We excluded it from the 100 held-out requests.
+[Contributing](CONTRIBUTING.md) · [Reproduce the study](docs/SHADOW.md#run-locally)
 
 ## Part 3A · Profile an existing agent
 
-Which tool sequences recur, what did those requests cost, and what evidence
-would you need to test reuse? From a clone with Python 3.11, run
+From the repository root with Python 3.11 on macOS or Linux, run
 
 ```sh
 ./pm-lab demo --examples
 ```
 
-The [local profiler](docs/PROFILER.md) reads JSON, JSONL, OTLP JSON and saved
-Opus canary traces. Try `./pm-lab analyze ./traces/ --metadata-only` on an
-approved export. These commands require no dependencies beyond Python, API keys,
-agent instrumentation or model downloads. Open the printed `report.html` path
-locally to see the model calls, costs and missing evidence for each workflow.
-The demo uses synthetic prices. Omit `--examples` to hide request wording.
-Establishing safe substitution and savings requires a separate evaluation.
+Open the printed `report.html` path. The demo profiles nine synthetic requests
+with simulated prices. Four requests used `get_order_details`. Two asked
+for a tracking number and two asked for order status. The report
+shows the model calls, associated costs and evidence missing for safe reuse.
+
+The [local profiler](docs/PROFILER.md) needs no extra packages, API keys,
+agent instrumentation or model downloads. Try `./pm-lab analyze ./traces/ --metadata-only`
+on an approved export in JSON, JSONL, OTLP JSON or the saved Opus canary format.
+Omit `--examples` from the demo to hide request wording.
 
 Try `./pm-lab analyze examples/gemini-cli/streams` on [seven captured Gemini
 CLI runs](examples/gemini-cli/README.md). The unmodified CLI executed local
@@ -101,7 +109,12 @@ produces four strategies in `metrics.csv` and 400 decisions in `traces.jsonl`.
 The demo uses a lexical stand-in. To reproduce the results below, follow
 the [pinned BGE instructions](docs/SEMANTIC.md#reproduce).
 
-## Headline result · Finding the right procedure
+## Part 2 · Finding the right procedure
+
+[![A simulated request for order W7300001 makes the original router abstain. The BGE router finds the tracking lookup, verifies access and returns T-715 locally.](docs/tracking-demo.svg)](reports/part-2-bge/example.json)
+
+This [demo request](reports/part-2-bge/example.json) motivated the experiment.
+Keyword rules also solved it. We excluded it from the 100 held-out requests.
 
 The [retrieval experiment](docs/SEMANTIC.md) compared four strategies on
 identical synthetic orders. Two strategies illustrate the trade-off.
